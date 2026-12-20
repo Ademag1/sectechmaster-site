@@ -1,0 +1,11 @@
+// SecTechMaster - Active Directory Attacks and Detection - KQL practice data setup
+// Run each command on its own (click inside it and press Shift+Enter), in order.
+.create-merge table ADEvents (TimeGenerated:datetime, Computer:string, Channel:string, EventID:int, TargetUserName:string, SubjectUserName:string, IpAddress:string, WorkstationName:string, LogonType:int, AuthenticationPackageName:string, LogonProcessName:string, ServiceName:string, TicketEncryptionType:string, PreAuthType:string, Status:string, NewProcessName:string, ParentProcessName:string, CommandLine:string, MemberName:string, ObjectDN:string, AttributeLDAPDisplayName:string, AttributeValue:string, Properties:string)
+
+.set-or-replace ADEvents <|
+    externaldata(TimeGenerated:datetime, Computer:string, Channel:string, EventID:int, TargetUserName:string, SubjectUserName:string, IpAddress:string, WorkstationName:string, LogonType:int, AuthenticationPackageName:string, LogonProcessName:string, ServiceName:string, TicketEncryptionType:string, PreAuthType:string, Status:string, NewProcessName:string, ParentProcessName:string, CommandLine:string, MemberName:string, ObjectDN:string, AttributeLDAPDisplayName:string, AttributeValue:string, Properties:string)
+    [h@"https://sectechmaster.com/ad-data/ADEvents.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+// Check: you should see 3,296 rows
+ADEvents | count

@@ -1,0 +1,56 @@
+// SecTechMaster - KQL and Microsoft Sentinel for SOC Beginners - practice data setup
+// Run each command on its own: click inside it and press Shift+Enter.
+// Commands that start with a dot are management commands. Run them in order.
+
+// ---- SecurityEvent ----
+.create-merge table SecurityEvent (TimeGenerated:datetime, Computer:string, EventID:int, Activity:string, Account:string, TargetUserName:string, SubjectUserName:string, IpAddress:string, LogonType:int, Status:string, SubStatus:string, NewProcessName:string, ParentProcessName:string, CommandLine:string, MemberName:string)
+
+.set-or-replace SecurityEvent <|
+    externaldata(TimeGenerated:datetime, Computer:string, EventID:int, Activity:string, Account:string, TargetUserName:string, SubjectUserName:string, IpAddress:string, LogonType:int, Status:string, SubStatus:string, NewProcessName:string, ParentProcessName:string, CommandLine:string, MemberName:string)
+    [h@"https://sectechmaster.com/kql-data/SecurityEvent.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+// ---- CommonSecurityLog ----
+.create-merge table CommonSecurityLog (TimeGenerated:datetime, DeviceVendor:string, DeviceProduct:string, DeviceName:string, DeviceAction:string, Activity:string, Protocol:string, SourceIP:string, SourcePort:int, DestinationIP:string, DestinationPort:int)
+
+.set-or-replace CommonSecurityLog <|
+    externaldata(TimeGenerated:datetime, DeviceVendor:string, DeviceProduct:string, DeviceName:string, DeviceAction:string, Activity:string, Protocol:string, SourceIP:string, SourcePort:int, DestinationIP:string, DestinationPort:int)
+    [h@"https://sectechmaster.com/kql-data/CommonSecurityLog.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+// ---- W3CIISLog ----
+.create-merge table W3CIISLog (TimeGenerated:datetime, Computer:string, sSiteName:string, cIP:string, csMethod:string, csUriStem:string, csUriQuery:string, scStatus:string, scBytes:long, csUserAgent:string)
+
+.set-or-replace W3CIISLog <|
+    externaldata(TimeGenerated:datetime, Computer:string, sSiteName:string, cIP:string, csMethod:string, csUriStem:string, csUriQuery:string, scStatus:string, scBytes:long, csUserAgent:string)
+    [h@"https://sectechmaster.com/kql-data/W3CIISLog.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+// ---- StmUsers ----
+.create-merge table StmUsers (UserName:string, Department:string, Title:string, IsAdmin:bool)
+
+.set-or-replace StmUsers <|
+    externaldata(UserName:string, Department:string, Title:string, IsAdmin:bool)
+    [h@"https://sectechmaster.com/kql-data/StmUsers.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+// ---- StmAssets ----
+.create-merge table StmAssets (Network:string, Host:string, AssetType:string, Owner:string, Location:string)
+
+.set-or-replace StmAssets <|
+    externaldata(Network:string, Host:string, AssetType:string, Owner:string, Location:string)
+    [h@"https://sectechmaster.com/kql-data/StmAssets.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+// ---- StmThreatIntel ----
+.create-merge table StmThreatIntel (IP:string, Threat:string, FirstReported:datetime, Confidence:string)
+
+.set-or-replace StmThreatIntel <|
+    externaldata(IP:string, Threat:string, FirstReported:datetime, Confidence:string)
+    [h@"https://sectechmaster.com/kql-data/StmThreatIntel.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+// ---- Check: you should see 6 rows ----
+union withsource=Table SecurityEvent, CommonSecurityLog, W3CIISLog, StmUsers, StmAssets, StmThreatIntel
+| summarize Rows=count() by Table
+| sort by Table asc

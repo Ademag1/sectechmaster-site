@@ -1,0 +1,57 @@
+UserName,Department,Title,IsAdmin
+aadams,Finance,Accountant,false
+abrown,Sales,Account Manager,false
+acarter,Marketing,Marketing Specialist,false
+akhan,Marketing,Marketing Specialist,false
+bcole,Sales,Account Manager,false
+bevans,HR,HR Advisor,false
+bnguyen,Finance,Accountant,false
+cdiaz,Sales,Account Manager,false
+cmartin,HR,HR Advisor,false
+dkim,Sales,Account Manager,false
+dlewis,Sales,Account Manager,false
+dmorris,Finance,Accountant,false
+efischer,Sales,Account Manager,false
+emiller,Sales,Account Manager,false
+eward,Finance,Accountant,false
+fgarcia,Operations,Operations Coordinator,false
+gbaker,Sales,Account Manager,false
+gwood,Sales,Account Manager,false
+hali,Marketing,Marketing Specialist,false
+hsato,IT,IT Technician,false
+jharris,Marketing,Marketing Specialist,false
+jsmith,IT,IT Technician,false
+jwilson,Finance,Accountant,false
+kmoore,IT,IT Technician,false
+kpatel,Sales,Account Manager,false
+kyoung,Operations,Operations Coordinator,false
+lchen,Finance,Accountant,false
+lmartin,Sales,Account Manager,false
+lroberts,Sales,Account Manager,false
+mlopez,Sales,Account Manager,false
+mokafor,Finance,Accountant,false
+mtaylor,Operations,Operations Coordinator,false
+nhughes,Sales,Account Manager,false
+nsingh,Marketing,Marketing Specialist,false
+ojohnson,Marketing,Marketing Specialist,false
+pdubois,Finance,Accountant,false
+pjones,HR,HR Advisor,false
+pwhite,Sales,Account Manager,false
+rking,Sales,Account Manager,false
+rpatel,Operations,Operations Coordinator,false
+rsilva,Sales,Account Manager,false
+sbell,Marketing,Marketing Specialist,false
+sclark,Finance,Accountant,false
+sgreen,Finance,Accountant,false
+swright,Marketing,Marketing Specialist,false
+thall,HR,HR Advisor,false
+tlee,Finance,Accountant,false
+tmorgan,Finance,Accountant,false
+vkumar,Operations,Operations Coordinator,false
+wjames,Marketing,Marketing Specialist,false
+wscott,Sales,Account Manager,false
+zwong,Marketing,Marketing Specialist,false
+adm_jsmith,IT,Domain Administrator,true
+svc_backup,IT,Service account (backup),false
+svc_sql,IT,Service account (SQL),false
+svc_web,IT,Service account (web app),false

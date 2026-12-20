@@ -112,6 +112,15 @@ footer{border-top:1px solid rgba(123,233,255,.1);background:radial-gradient(elli
 .toast.show{opacity:1;transform:none}
 @media(max-width:900px){.register{grid-template-columns:1fr}.trio{grid-template-columns:1fr;gap:22px}}
 @media(max-width:700px){.wrap{width:calc(100% - 28px)}.links{display:none}.hero{min-height:92vh;align-items:flex-end}.heroArt{object-position:65% center}.heroShade{background:radial-gradient(ellipse 90% 48% at 68% 42%,rgba(32,188,177,.34) 0%,rgba(17,111,150,.20) 48%,transparent 100%),linear-gradient(180deg,rgba(3,8,13,.62) 0%,rgba(4,25,35,.73) 45%,rgba(7,35,72,.88) 100%)}.gridNoise{-webkit-mask-image:linear-gradient(180deg,transparent,#000);mask-image:linear-gradient(180deg,transparent,#000)}.heroInner{padding-top:90px}.foot{flex-direction:column;align-items:flex-start}}
+.card.book{min-height:0}
+.bCover{background:#06111b;padding:18px 18px 0;display:flex;justify-content:center}
+.bCover img{width:100%;max-width:200px;aspect-ratio:8.5/11;object-fit:cover;border-radius:6px;box-shadow:0 12px 28px rgba(0,0,0,.45);display:block}
+.bTitle{font-size:21px;line-height:1.05;margin:0 0 8px;font-weight:700}
+.bPrice{font-size:22px;font-weight:700;margin:0 0 10px}
+.bPrice span{font-size:11px;font-weight:600;color:var(--muted);margin-left:4px}
+.card.soon{opacity:.8}
+.soonHead{margin-top:56px}
+.socBundle{background:#06111b!important}
 </style></head>
 <body>
 <header class="nav"><div class="wrap navRow">
@@ -154,22 +163,100 @@ footer{border-top:1px solid rgba(123,233,255,.1);background:radial-gradient(elli
         <a class="sample" href="/study-guide.html#preview">Read a free sample →</a>
       </div>
     </article>
-    <article class="card">
-      <div class="cTop soc"><div class="kicker">Complete edition</div><div><div class="cRule"></div><h3 class="display">SOC Analyst 1-2-3</h3></div></div>
-      <div class="cBody"><p>A field guide for developing alert triage, investigation, and analyst instincts. €13.99 for the complete edition.</p>
-        <a class="cAction soc" href="https://payhip.com/b/mz2Pp">Buy now →</a>
+    <article class="card featured">
+      <div class="cTop bundle socBundle"><img src="/covers/soc-complete.jpg" alt="SOC Analyst 1-2-3 Complete Edition cover" loading="lazy"></div>
+      <div class="cBody"><div class="kicker bundleKicker">Complete edition + training app</div>
+        <h3 class="display bundleTitle">SOC Analyst 1-2-3: Complete Edition</h3>
+        <div class="price">€29.99 <span>book + app</span></div>
+        <p>All three books in one 383-page PDF, plus the offline SOC training app: 78 lessons with quizzes, 106 investigation cases and hands-on labs. The app is only included in this edition.</p>
+        <div class="shops"><a class="cAction soc" href="https://payhip.com/b/mz2Pp">Buy on Payhip →</a><a class="cAction soc" href="https://www.etsy.com/listing/4644932566/soc-analyst-1-2-3-complete-edition" target="_blank" rel="noopener">Buy on Etsy →</a></div>
         <a class="sample" href="/SOC-Analyst-1-2-3-Free-Sample.pdf" target="_blank">Read a free sample →</a>
       </div>
     </article>
-    <article class="card">
-      <div class="cTop linux"><div class="kicker">Investigation</div><div><div class="cRule"></div><h3 class="display">Linux Security</h3></div></div>
-      <div class="cBody"><p>Follow evidence, inspect systems, and sharpen terminal-led investigation skills.</p>
+    <article class="card book">
+      <div class="bCover"><img src="/covers/soc-book-1.jpg" alt="Foundations cover" loading="lazy"></div>
+      <div class="cBody"><div class="kicker bundleKicker">SOC Analyst 1-2-3 · Book 1</div>
+        <h3 class="display bTitle">Foundations</h3>
+        <div class="bPrice">€12.99 <span>ebook</span></div>
+        <p>Networking for analysts, SIEM basics and SOC Level 1 alert triage. 30 chapters, PDF + flipbook.</p>
+        <div class="shops"><a class="cAction soc" href="https://www.etsy.com/listing/4644915280/soc-analyst-book-1-foundations" target="_blank" rel="noopener">Ebook on Etsy →</a></div>
+      </div>
+    </article>
+    <article class="card book">
+      <div class="bCover"><img src="/covers/soc-book-2.jpg" alt="Investigation &amp; Hunting cover" loading="lazy"></div>
+      <div class="cBody"><div class="kicker bundleKicker">SOC Analyst 1-2-3 · Book 2</div>
+        <h3 class="display bTitle">Investigation &amp; Hunting</h3>
+        <div class="bPrice">€12.99 <span>ebook</span></div>
+        <p>SOC Levels 2 and 3: investigation, threat hunting, detection engineering and DFIR. PDF + flipbook.</p>
+        <div class="shops"><a class="cAction soc" href="https://www.etsy.com/listing/4644933465/soc-analyst-book-2-investigation-and" target="_blank" rel="noopener">Ebook on Etsy →</a></div>
+      </div>
+    </article>
+    <article class="card book">
+      <div class="bCover"><img src="/covers/soc-book-3.jpg" alt="Cloud &amp; Azure cover" loading="lazy"></div>
+      <div class="cBody"><div class="kicker bundleKicker">SOC Analyst 1-2-3 · Book 3</div>
+        <h3 class="display bTitle">Cloud &amp; Azure</h3>
+        <div class="bPrice">€10.99 <span>ebook</span></div>
+        <p>Security operations on AWS, Azure and Microsoft 365, from first finding to response. PDF + flipbook.</p>
+        <div class="shops"><a class="cAction soc" href="https://www.etsy.com/listing/4644928940/soc-analyst-book-3-cloud-and-azure-cloud" target="_blank" rel="noopener">Ebook on Etsy →</a></div>
+      </div>
+    </article>
+    <article class="card book">
+      <div class="bCover"><img src="/covers/linux-security.jpg" alt="Linux Security cover" loading="lazy"></div>
+      <div class="cBody"><div class="kicker bundleKicker">Investigation field guide</div>
+        <h3 class="display bTitle">Linux Security</h3>
+        <div class="bPrice">€12.99 <span>ebook</span></div>
+        <p>Investigate a compromised Linux system step by step from the terminal. PDF, flipbook and practice data.</p>
+        <div class="shops"><a class="cAction linux" href="https://www.etsy.com/listing/4634018231/linux-security-investigation-field-guide" target="_blank" rel="noopener">Ebook on Etsy →</a></div>
+      </div>
+    </article>
+    <article class="card book">
+      <div class="bCover"><img src="/covers/windows-security.jpg" alt="Windows Security cover" loading="lazy"></div>
+      <div class="cBody"><div class="kicker bundleKicker">Investigation field guide</div>
+        <h3 class="display bTitle">Windows Security</h3>
+        <div class="bPrice">€12.99 <span>ebook</span></div>
+        <p>Accounts, processes, persistence, event logs and lateral movement on Windows. PDF, flipbook and practice data.</p>
+        <div class="shops"><a class="cAction windows" href="https://www.etsy.com/listing/4639554512/windows-security-investigation-field" target="_blank" rel="noopener">Ebook on Etsy →</a></div>
+      </div>
+    </article>
+    <article class="card book">
+      <div class="bCover"><img src="/covers/it-book-1.jpg" alt="Foundations cover" loading="lazy"></div>
+      <div class="cBody"><div class="kicker bundleKicker">Introduction to IT Infrastructure · Book 1</div>
+        <h3 class="display bTitle">Foundations</h3>
+        <div class="bPrice">€12.99 <span>ebook</span></div>
+        <p>How computers, servers, networks, storage and the cloud work together. For complete beginners.</p>
+        <div class="shops"><a class="cAction practice" href="https://www.etsy.com/listing/4639561446/introduction-to-it-infrastructure-book-1" target="_blank" rel="noopener">Ebook on Etsy →</a></div>
+      </div>
+    </article>
+    <article class="card book">
+      <div class="bCover"><img src="/covers/it-book-2.jpg" alt="Security, Data Centres &amp; Operations cover" loading="lazy"></div>
+      <div class="cBody"><div class="kicker bundleKicker">Introduction to IT Infrastructure · Book 2</div>
+        <h3 class="display bTitle">Security, Data Centres &amp; Operations</h3>
+        <div class="bPrice">€12.99 <span>ebook</span></div>
+        <p>Security, data centres, monitoring, risk, backups and disaster recovery. PDF + flipbook.</p>
+        <div class="shops"><a class="cAction practice" href="https://www.etsy.com/listing/4639565450/introduction-to-it-infrastructure-book-2" target="_blank" rel="noopener">Ebook on Etsy →</a></div>
+      </div>
+    </article>
+  </div>
+  <div class="head soonHead"><div><div class="eyebrow">Coming soon</div><h2 class="display">Next releases</h2></div><p>New field guides and SIEM books being prepared for release.</p></div>
+  <div class="products">
+    <article class="card book soon">
+      <div class="bCover"><img src="/covers/ad-attacks.jpg" alt="Active Directory Attacks &amp; Detection cover" loading="lazy"></div>
+      <div class="cBody"><div class="kicker bundleKicker">Investigation field guide</div>
+        <h3 class="display bTitle">Active Directory Attacks &amp; Detection</h3>
         <span class="cAction disabled">Coming soon</span>
       </div>
     </article>
-    <article class="card">
-      <div class="cTop windows"><div class="kicker">Investigation</div><div><div class="cRule"></div><h3 class="display">Windows Security</h3></div></div>
-      <div class="cBody"><p>Build confidence reading activity, analysing logs, and investigating endpoints.</p>
+    <article class="card book soon">
+      <div class="bCover"><img src="/covers/splunk-spl.jpg" alt="Splunk SPL for SOC Beginners cover" loading="lazy"></div>
+      <div class="cBody"><div class="kicker bundleKicker">SIEM series · Book 1</div>
+        <h3 class="display bTitle">Splunk SPL for SOC Beginners</h3>
+        <span class="cAction disabled">Coming soon</span>
+      </div>
+    </article>
+    <article class="card book soon">
+      <div class="bCover"><img src="/covers/kql-sentinel.jpg" alt="KQL &amp; Microsoft Sentinel for SOC Beginners cover" loading="lazy"></div>
+      <div class="cBody"><div class="kicker bundleKicker">SIEM series · Book 2</div>
+        <h3 class="display bTitle">KQL &amp; Microsoft Sentinel for SOC Beginners</h3>
         <span class="cAction disabled">Coming soon</span>
       </div>
     </article>
@@ -217,8 +304,10 @@ footer{border-top:1px solid rgba(123,233,255,.1);background:radial-gradient(elli
           <option value="" disabled selected>Select a resource</option>
           <option>Security+ Study Guide + App</option>
           <option>SOC Analyst 1-2-3</option>
-          <option>Linux Security Investigation</option>
-          <option>Windows Security</option>
+          <option>Linux or Windows Security field guide</option>
+          <option>Introduction to IT Infrastructure</option>
+          <option>Active Directory Attacks &amp; Detection</option>
+          <option>Splunk SPL or KQL &amp; Sentinel</option>
         </select>
         <p class="help">Select the product you would like to receive more information about.</p>
       </div>

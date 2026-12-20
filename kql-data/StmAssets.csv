@@ -1,0 +1,59 @@
+Network,Host,AssetType,Owner,Location
+10.0.1.1/32,WS-001,workstation,aadams,Head office
+10.0.1.2/32,WS-002,workstation,abrown,Head office
+10.0.1.3/32,WS-003,workstation,acarter,Head office
+10.0.1.4/32,WS-004,workstation,bcole,Head office
+10.0.1.5/32,WS-005,workstation,bevans,Head office
+10.0.1.6/32,WS-006,workstation,bnguyen,Head office
+10.0.1.7/32,WS-007,workstation,cdiaz,Head office
+10.0.1.8/32,WS-008,workstation,cmartin,Head office
+10.0.1.9/32,WS-009,workstation,dkim,Head office
+10.0.1.10/32,WS-010,workstation,dlewis,Head office
+10.0.1.11/32,WS-011,workstation,dmorris,Head office
+10.0.1.12/32,WS-012,workstation,efischer,Head office
+10.0.1.13/32,WS-013,workstation,emiller,Head office
+10.0.1.14/32,WS-014,workstation,akhan,Head office
+10.0.1.15/32,WS-015,workstation,eward,Head office
+10.0.1.16/32,WS-016,workstation,fgarcia,Head office
+10.0.1.17/32,WS-017,workstation,gbaker,Head office
+10.0.1.18/32,WS-018,workstation,gwood,Head office
+10.0.1.19/32,WS-019,workstation,hali,Head office
+10.0.1.20/32,WS-020,workstation,hsato,Head office
+10.0.1.21/32,WS-021,workstation,jharris,Head office
+10.0.1.22/32,WS-022,workstation,jsmith,Head office
+10.0.1.23/32,WS-023,workstation,jwilson,Head office
+10.0.1.24/32,WS-024,workstation,kmoore,Head office
+10.0.1.25/32,WS-025,workstation,kpatel,Head office
+10.0.1.26/32,WS-026,workstation,kyoung,Head office
+10.0.1.27/32,WS-027,workstation,lchen,Head office
+10.0.1.28/32,WS-028,workstation,lmartin,Head office
+10.0.1.29/32,WS-029,workstation,lroberts,Head office
+10.0.1.30/32,WS-030,workstation,mlopez,Head office
+10.0.1.31/32,WS-031,workstation,rpatel,Head office
+10.0.1.32/32,WS-032,workstation,mokafor,Head office
+10.0.1.33/32,WS-033,workstation,mtaylor,Head office
+10.0.1.34/32,WS-034,workstation,nhughes,Head office
+10.0.1.35/32,WS-035,workstation,nsingh,Head office
+10.0.1.36/32,WS-036,workstation,ojohnson,Head office
+10.0.1.37/32,WS-037,workstation,pdubois,Head office
+10.0.1.38/32,WS-038,workstation,pjones,Head office
+10.0.1.39/32,WS-039,workstation,pwhite,Head office
+10.0.1.40/32,WS-040,workstation,rking,Head office
+10.0.1.41/32,WS-041,workstation,rsilva,Head office
+10.0.1.42/32,WS-042,workstation,sbell,Head office
+10.0.1.43/32,WS-043,workstation,sclark,Head office
+10.0.1.44/32,WS-044,workstation,sgreen,Head office
+10.0.1.45/32,WS-045,workstation,swright,Head office
+10.0.1.46/32,WS-046,workstation,thall,Head office
+10.0.1.47/32,WS-047,workstation,tlee,Head office
+10.0.1.48/32,WS-048,workstation,tmorgan,Head office
+10.0.1.49/32,WS-049,workstation,vkumar,Head office
+10.0.1.50/32,WS-050,workstation,wjames,Head office
+10.0.1.51/32,WS-051,workstation,wscott,Head office
+10.0.1.52/32,WS-052,workstation,zwong,Head office
+10.0.0.53/32,DC01,domain controller,IT,Server room
+10.0.2.10/32,SRV-FILE01,file server,IT,Server room
+10.0.2.20/32,SRV-APP01,application server,IT,Server room
+10.0.2.30/32,SQL01,database server,IT,Server room
+10.0.9.0/24,VPN-POOL,vpn address range,IT,Remote
+198.51.100.10/32,WEB01,public web server,IT,DMZ

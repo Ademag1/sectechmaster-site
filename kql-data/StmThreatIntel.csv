@@ -1,0 +1,6 @@
+IP,Threat,FirstReported,Confidence
+203.0.113.45,password spraying,2026-11-10T00:00:00Z,high
+198.51.100.23,web scanning and SQL injection,2026-11-02T00:00:00Z,high
+192.0.2.66,ransomware command and control,2026-10-28T00:00:00Z,high
+192.0.2.140,phishing kit hosting,2026-11-05T00:00:00Z,medium
+203.0.113.200,brute force against RDP,2026-11-12T00:00:00Z,medium
