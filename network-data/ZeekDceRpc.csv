@@ -1,0 +1,8 @@
+ts,uid,id_orig_h,id_resp_h,named_pipe,endpoint,operation
+2026-12-14T08:15:00.000Z,CEHXWenBZvanKIKPqF,10.10.20.41,10.10.10.40,\pipe\svcctl,svcctl,QueryServiceStatus
+2026-12-15T08:15:00.000Z,CuooWfqxNVYe3LDZLC,10.10.20.41,10.10.10.40,\pipe\svcctl,svcctl,QueryServiceStatus
+2026-12-15T10:07:10.000Z,C6zAG0ysxjjHGxeeWt,10.10.20.24,10.10.10.21,\pipe\svcctl,svcctl,OpenSCManagerW
+2026-12-15T10:07:12.000Z,C6zAG0ysxjjHGxeeWt,10.10.20.24,10.10.10.21,\pipe\svcctl,svcctl,CreateServiceW
+2026-12-15T10:07:14.000Z,C6zAG0ysxjjHGxeeWt,10.10.20.24,10.10.10.21,\pipe\svcctl,svcctl,StartServiceW
+2026-12-15T10:07:56.000Z,C6zAG0ysxjjHGxeeWt,10.10.20.24,10.10.10.21,\pipe\svcctl,svcctl,DeleteService
+2026-12-16T08:15:00.000Z,CbCe2P7wBvIHO7SZLh,10.10.20.41,10.10.10.40,\pipe\svcctl,svcctl,QueryServiceStatus

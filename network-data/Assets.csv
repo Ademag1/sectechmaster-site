@@ -1,0 +1,47 @@
+ip,host,user,role
+10.10.20.11,WS-001,award,Workstation
+10.10.20.12,WS-002,bcole,Workstation
+10.10.20.13,WS-003,cprice,Workstation
+10.10.20.14,WS-004,dmoss,Workstation
+10.10.20.15,WS-005,efox,Workstation
+10.10.20.16,WS-006,fhart,Workstation
+10.10.20.17,WS-007,glane,Workstation
+10.10.20.18,WS-008,hreed,Workstation
+10.10.20.19,WS-009,ishaw,Workstation
+10.10.20.20,WS-010,jwebb,Workstation
+10.10.20.21,WS-011,kross,Workstation
+10.10.20.22,WS-012,ldean,Workstation
+10.10.20.23,WS-013,mford,Workstation
+10.10.20.24,WS-014,ahill,Workstation
+10.10.20.25,WS-015,nkerr,Workstation
+10.10.20.26,WS-016,onash,Workstation
+10.10.20.27,WS-017,ppope,Workstation
+10.10.20.28,WS-018,qrowe,Workstation
+10.10.20.29,WS-019,rstone,Workstation
+10.10.20.30,WS-020,stodd,Workstation
+10.10.20.31,WS-021,tvale,Workstation
+10.10.20.32,WS-022,uwade,Workstation
+10.10.20.33,WS-023,vyork,Workstation
+10.10.20.34,WS-024,wash,Workstation
+10.10.20.35,WS-025,xbell,Workstation
+10.10.20.36,WS-026,ycross,Workstation
+10.10.20.37,WS-027,zdrake,Workstation
+10.10.20.38,WS-028,aellis,Workstation
+10.10.20.39,WS-029,bfrost,Workstation
+10.10.20.40,WS-030,cgale,Workstation
+10.10.20.41,WS-031,jroberts,Workstation
+10.10.20.42,WS-032,dhayes,Workstation
+10.10.20.43,WS-033,eirwin,Workstation
+10.10.20.44,WS-034,fjudd,Workstation
+10.10.20.45,WS-035,gknox,Workstation
+10.10.20.46,WS-036,hlowe,Workstation
+10.10.20.47,WS-037,imills,Workstation
+10.10.20.48,WS-038,jnorth,Workstation
+10.10.20.49,WS-039,koakes,Workstation
+10.10.20.50,WS-040,lpark,Workstation
+10.10.10.10,DC01,,Domain controller and DNS
+10.10.10.21,FS01,,File server
+10.10.10.30,WEB01,,Intranet web server
+10.10.10.40,SQL01,,Database server
+10.10.10.50,PRINT01,,Print server
+10.10.10.60,NAS01,,Backup storage

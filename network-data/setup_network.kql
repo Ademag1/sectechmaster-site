@@ -1,0 +1,55 @@
+// SecTechMaster - Network Traffic Investigation Field Guide - KQL practice data setup
+// Run each command on its own (click inside it and press Shift+Enter), in order.
+
+.create-merge table ZeekConn (ts:datetime, uid:string, id_orig_h:string, id_orig_p:int, id_resp_h:string, id_resp_p:int, proto:string, service:string, duration:real, orig_bytes:long, resp_bytes:long, conn_state:string, history:string, orig_pkts:long, resp_pkts:long, local_orig:string)
+
+.set-or-replace ZeekConn <|
+    externaldata(ts:datetime, uid:string, id_orig_h:string, id_orig_p:int, id_resp_h:string, id_resp_p:int, proto:string, service:string, duration:real, orig_bytes:long, resp_bytes:long, conn_state:string, history:string, orig_pkts:long, resp_pkts:long, local_orig:string)
+    [h@"https://sectechmaster.com/network-data/ZeekConn.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table ZeekDns (ts:datetime, uid:string, id_orig_h:string, id_resp_h:string, query:string, qtype_name:string, rcode_name:string, answers:string, TTLs:string, trans_id:int)
+
+.set-or-replace ZeekDns <|
+    externaldata(ts:datetime, uid:string, id_orig_h:string, id_resp_h:string, query:string, qtype_name:string, rcode_name:string, answers:string, TTLs:string, trans_id:int)
+    [h@"https://sectechmaster.com/network-data/ZeekDns.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table ZeekHttp (ts:datetime, uid:string, id_orig_h:string, id_resp_h:string, id_resp_p:int, method:string, host:string, uri:string, referrer:string, user_agent:string, request_body_len:long, response_body_len:long, status_code:int, resp_mime_types:string)
+
+.set-or-replace ZeekHttp <|
+    externaldata(ts:datetime, uid:string, id_orig_h:string, id_resp_h:string, id_resp_p:int, method:string, host:string, uri:string, referrer:string, user_agent:string, request_body_len:long, response_body_len:long, status_code:int, resp_mime_types:string)
+    [h@"https://sectechmaster.com/network-data/ZeekHttp.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table ZeekSsl (ts:datetime, uid:string, id_orig_h:string, id_resp_h:string, id_resp_p:int, version:string, server_name:string, ja4:string, subject:string, issuer:string, validation_status:string, cert_not_before:string, cert_not_after:string, established:string)
+
+.set-or-replace ZeekSsl <|
+    externaldata(ts:datetime, uid:string, id_orig_h:string, id_resp_h:string, id_resp_p:int, version:string, server_name:string, ja4:string, subject:string, issuer:string, validation_status:string, cert_not_before:string, cert_not_after:string, established:string)
+    [h@"https://sectechmaster.com/network-data/ZeekSsl.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table ZeekSmb (ts:datetime, uid:string, id_orig_h:string, id_resp_h:string, path:string, share_type:string)
+
+.set-or-replace ZeekSmb <|
+    externaldata(ts:datetime, uid:string, id_orig_h:string, id_resp_h:string, path:string, share_type:string)
+    [h@"https://sectechmaster.com/network-data/ZeekSmb.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table ZeekDceRpc (ts:datetime, uid:string, id_orig_h:string, id_resp_h:string, named_pipe:string, endpoint:string, operation:string)
+
+.set-or-replace ZeekDceRpc <|
+    externaldata(ts:datetime, uid:string, id_orig_h:string, id_resp_h:string, named_pipe:string, endpoint:string, operation:string)
+    [h@"https://sectechmaster.com/network-data/ZeekDceRpc.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table Assets (ip:string, host:string, user:string, role:string)
+
+.set-or-replace Assets <|
+    externaldata(ip:string, host:string, user:string, role:string)
+    [h@"https://sectechmaster.com/network-data/Assets.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+// Check: ZeekConn 16,296 / ZeekDns 4,731 / ZeekHttp 1,006 / ZeekSsl 7,295 / ZeekSmb 673 / ZeekDceRpc 7 / Assets 46
+union withsource=Table ZeekConn, ZeekDns, ZeekHttp, ZeekSsl, ZeekSmb, ZeekDceRpc, Assets
+| summarize count() by Table
