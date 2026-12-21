@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phishing Investigation practice data | SecTechMaster</title>
+<meta name="robots" content="noindex">
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 30%,#3a2412,#1a0f08 60%,#0d0704);color:#f6ebe2;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.card{max-width:540px;margin:24px;padding:32px;border:1px solid #ff9a3c55;border-radius:14px;background:#22150ccc}
+.brand{font-weight:700}.brand b{color:#ff9a3c}
+h1{font-size:26px;margin:18px 0 6px}p{color:#d8c6b8;line-height:1.55}
+a.btn{display:inline-block;margin:10px 0 4px;padding:13px 20px;border-radius:9px;background:#ff9a3c;color:#1a0f08;font-weight:700;text-decoration:none}
+a.alt{background:transparent;color:#ff9a3c;border:1px solid #ff9a3c}
+ul{color:#d8c6b8;line-height:1.7;padding-left:20px}small{color:#a58f80}
+</style></head><body><div class="card">
+<div class="brand">Sec<b>TechMaster</b></div>
+<h1>Phishing Investigation Field Guide</h1>
+<p>Practice data for every lab in the book: 8 sample emails, 2 harmless attachments and one week of email, proxy, sign-in and mailbox logs.</p>
+<a class="btn" href="SecTechMaster_Phishing_Practice_Data.zip" download>Download everything (.zip)</a><br>
+<a class="btn alt" href="sectechmaster_phishing_data.tgz" download>Splunk app only (.tgz)</a><br>
+<a class="btn alt" href="setup_phishing.kql" download>KQL setup script only</a>
+<ul><li>Splunk: index soc_mail, sourcetypes stm:email, stm:proxy, stm:signin, stm:audit</li><li>KQL (Azure Data Explorer): tables EmailEvents, ProxyLogs, SignInLogs, MailboxAudit</li><li>Northbridge Logistics, 7 to 11 December 2026, all times UTC</li></ul>
+<small>Fictional practice data for readers of the book. All people, domains and addresses are invented; domains use .example and IPs come from documentation ranges.</small>
+</div></body></html>

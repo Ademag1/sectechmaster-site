@@ -1,0 +1,614 @@
+Timestamp,User,IPAddress,Country,City,App,Result,FailureReason,MFA,UserAgent,Device
+2026-12-07T07:01:51Z,rsantos@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-122
+2026-12-07T07:03:09Z,lmeyer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-133
+2026-12-07T07:06:14Z,nsilva@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-111
+2026-12-07T07:06:57Z,tberg@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-139
+2026-12-07T07:10:07Z,tshah@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-124
+2026-12-07T07:12:04Z,lmeyer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-133
+2026-12-07T07:15:31Z,tnguyen@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-102
+2026-12-07T07:18:24Z,cmartin@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-114
+2026-12-07T07:23:02Z,lmoreau@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-109
+2026-12-07T07:36:00Z,mgarcia@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-101
+2026-12-07T07:36:39Z,mbianchi@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-119
+2026-12-07T07:43:47Z,dpatel@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-104
+2026-12-07T07:50:50Z,shaas@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-138
+2026-12-07T07:50:57Z,jlopez@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-118
+2026-12-07T07:52:11Z,lmoreau@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-109
+2026-12-07T07:55:58Z,ipetrov@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-117
+2026-12-07T08:03:46Z,pdubois@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-121
+2026-12-07T08:25:22Z,hlaurent@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-131
+2026-12-07T08:26:44Z,rwilson@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-106
+2026-12-07T08:31:29Z,jlopez@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-118
+2026-12-07T08:34:46Z,piyer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-136
+2026-12-07T08:43:54Z,rwalsh@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-137
+2026-12-07T08:47:14Z,vlindqvist@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-125
+2026-12-07T08:48:02Z,nkowalski@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-120
+2026-12-07T08:58:20Z,mgarcia@northbridge.example,203.0.113.77,NL,Amsterdam,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (X11; Linux x86_64) Firefox/128.0,
+2026-12-07T08:59:57Z,cmartin@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-114
+2026-12-07T09:00:21Z,oprice@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-07T09:04:02Z,mgarcia@northbridge.example,203.0.113.77,NL,Amsterdam,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (X11; Linux x86_64) Firefox/128.0,
+2026-12-07T09:16:18Z,efischer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-110
+2026-12-07T09:16:24Z,urao@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-140
+2026-12-07T09:24:19Z,tberg@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-139
+2026-12-07T09:31:31Z,lmeyer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-133
+2026-12-07T09:33:01Z,pdubois@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-121
+2026-12-07T09:42:33Z,hlaurent@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-131
+2026-12-07T09:57:46Z,wyoung@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-126
+2026-12-07T10:02:58Z,sreid@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-123
+2026-12-07T10:05:08Z,piyer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-136
+2026-12-07T10:16:40Z,icosta@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-132
+2026-12-07T10:17:53Z,ohaddad@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-113
+2026-12-07T10:19:20Z,hnovak@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-116
+2026-12-07T10:20:06Z,hlaurent@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-131
+2026-12-07T10:26:42Z,bclarke@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-115
+2026-12-07T10:35:56Z,ohaddad@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-113
+2026-12-07T10:36:44Z,vlindqvist@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-125
+2026-12-07T10:37:28Z,lmeyer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-133
+2026-12-07T10:39:26Z,tberg@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-139
+2026-12-07T10:41:05Z,rwilson@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-106
+2026-12-07T10:41:29Z,wyoung@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-126
+2026-12-07T10:48:11Z,ipetrov@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-117
+2026-12-07T10:49:33Z,rwilson@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-106
+2026-12-07T10:50:22Z,cmartin@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-114
+2026-12-07T10:53:11Z,ydemir@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-127
+2026-12-07T11:02:56Z,lbrown@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-103
+2026-12-07T11:06:44Z,lmoreau@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-109
+2026-12-07T11:08:28Z,gkim@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-130
+2026-12-07T11:18:35Z,icosta@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-132
+2026-12-07T11:19:17Z,rsantos@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-122
+2026-12-07T11:20:53Z,lmoreau@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-109
+2026-12-07T11:24:34Z,gkim@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-130
+2026-12-07T11:25:12Z,jcarter@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-105
+2026-12-07T11:27:53Z,shaas@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-138
+2026-12-07T11:30:34Z,cmartin@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-114
+2026-12-07T11:32:18Z,zevans@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-128
+2026-12-07T11:33:48Z,rwilson@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-106
+2026-12-07T11:45:34Z,akhan@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-108
+2026-12-07T11:56:10Z,srossi@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-112
+2026-12-07T12:02:20Z,efischer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-110
+2026-12-07T12:05:49Z,gkim@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-130
+2026-12-07T12:07:24Z,urao@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-140
+2026-12-07T12:09:44Z,urao@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-140
+2026-12-07T12:11:38Z,kokafor@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-107
+2026-12-07T12:12:29Z,vlindqvist@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-125
+2026-12-07T12:25:46Z,nkowalski@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-120
+2026-12-07T12:28:35Z,dpatel@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-104
+2026-12-07T12:30:34Z,oprice@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-07T12:34:36Z,tshah@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-124
+2026-12-07T12:35:19Z,tnguyen@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-102
+2026-12-07T12:39:03Z,jcarter@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-105
+2026-12-07T12:44:55Z,tberg@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-139
+2026-12-07T12:49:07Z,piyer@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-136
+2026-12-07T13:08:26Z,rwilson@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-106
+2026-12-07T13:09:51Z,tshah@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-124
+2026-12-07T13:11:09Z,oprice@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-07T13:13:16Z,oprice@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-07T13:21:47Z,lbrown@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-103
+2026-12-07T13:24:55Z,ydemir@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-127
+2026-12-07T13:28:26Z,mbianchi@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-119
+2026-12-07T13:31:30Z,ydemir@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-127
+2026-12-07T13:39:06Z,akhan@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-108
+2026-12-07T13:41:32Z,ipetrov@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-117
+2026-12-07T13:41:35Z,zevans@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-128
+2026-12-07T13:42:34Z,mng@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-134
+2026-12-07T13:44:47Z,vlindqvist@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-125
+2026-12-07T13:50:22Z,amurphy@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-129
+2026-12-07T13:54:53Z,sreid@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-123
+2026-12-07T14:00:51Z,shaas@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-138
+2026-12-07T14:01:38Z,mbianchi@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-119
+2026-12-07T14:11:00Z,wyoung@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-126
+2026-12-07T14:22:30Z,amurphy@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-129
+2026-12-07T14:28:19Z,icosta@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-132
+2026-12-07T14:30:33Z,icosta@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-132
+2026-12-07T14:35:23Z,amurphy@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-129
+2026-12-07T14:35:28Z,urao@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-140
+2026-12-07T14:42:30Z,kokafor@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-107
+2026-12-07T14:42:45Z,mng@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-134
+2026-12-07T14:44:25Z,pdubois@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-121
+2026-12-07T14:45:07Z,nsilva@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-111
+2026-12-07T14:47:38Z,jcarter@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-105
+2026-12-07T14:48:52Z,lmoreau@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-109
+2026-12-07T14:57:10Z,sreid@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-123
+2026-12-07T14:58:14Z,bclarke@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-115
+2026-12-07T14:58:17Z,srossi@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-112
+2026-12-07T14:58:45Z,kokafor@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-107
+2026-12-07T15:08:40Z,rwalsh@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-137
+2026-12-07T15:27:20Z,shaas@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-138
+2026-12-07T15:34:46Z,akhan@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-108
+2026-12-07T15:37:45Z,nsilva@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-111
+2026-12-07T15:38:12Z,wyoung@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-126
+2026-12-07T15:42:36Z,hnovak@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-116
+2026-12-07T15:47:51Z,efischer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-110
+2026-12-07T16:03:34Z,rwalsh@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-137
+2026-12-07T16:12:33Z,nsilva@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-111
+2026-12-07T16:24:35Z,jlopez@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-118
+2026-12-07T16:34:36Z,mgarcia@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-101
+2026-12-07T16:39:41Z,mbianchi@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-119
+2026-12-07T16:42:35Z,hlaurent@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-131
+2026-12-07T16:44:21Z,rsantos@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-122
+2026-12-07T16:45:19Z,akhan@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-108
+2026-12-07T16:54:04Z,jcarter@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-105
+2026-12-08T07:01:00Z,nkowalski@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-120
+2026-12-08T07:25:52Z,rwalsh@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-137
+2026-12-08T07:29:31Z,rsantos@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-122
+2026-12-08T07:30:15Z,bclarke@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-115
+2026-12-08T07:33:36Z,lmeyer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-133
+2026-12-08T07:34:55Z,hlaurent@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-131
+2026-12-08T07:36:19Z,kokafor@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-107
+2026-12-08T07:37:11Z,efischer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-110
+2026-12-08T07:42:26Z,rsantos@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-122
+2026-12-08T07:46:48Z,mgarcia@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-101
+2026-12-08T07:48:02Z,bclarke@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-115
+2026-12-08T07:49:34Z,cmartin@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-114
+2026-12-08T08:06:14Z,sreid@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-123
+2026-12-08T08:08:59Z,pdubois@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-121
+2026-12-08T08:13:48Z,mgarcia@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-101
+2026-12-08T08:36:52Z,amurphy@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-129
+2026-12-08T08:39:27Z,jlopez@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-118
+2026-12-08T08:51:00Z,vlindqvist@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-125
+2026-12-08T08:56:04Z,gkim@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-130
+2026-12-08T09:08:02Z,nsilva@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-111
+2026-12-08T09:08:03Z,hlaurent@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-131
+2026-12-08T09:10:46Z,bclarke@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-115
+2026-12-08T09:15:35Z,ydemir@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-127
+2026-12-08T09:17:13Z,mbianchi@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-119
+2026-12-08T09:19:10Z,tshah@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-124
+2026-12-08T09:27:29Z,hnovak@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-116
+2026-12-08T09:30:06Z,rwilson@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-106
+2026-12-08T09:36:50Z,jcarter@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-105
+2026-12-08T09:43:42Z,mbianchi@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-119
+2026-12-08T09:44:19Z,rwalsh@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-137
+2026-12-08T09:45:32Z,jlopez@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-118
+2026-12-08T09:47:10Z,icosta@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-132
+2026-12-08T09:59:54Z,ydemir@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-127
+2026-12-08T10:03:47Z,jlopez@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-118
+2026-12-08T10:04:49Z,ipetrov@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-117
+2026-12-08T10:08:13Z,ipetrov@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-117
+2026-12-08T10:08:42Z,lbrown@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-103
+2026-12-08T10:18:43Z,tnguyen@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-102
+2026-12-08T10:26:24Z,dpatel@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-104
+2026-12-08T10:27:26Z,zevans@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-128
+2026-12-08T10:36:17Z,tshah@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-124
+2026-12-08T10:43:11Z,wyoung@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-126
+2026-12-08T10:54:22Z,vlindqvist@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-125
+2026-12-08T11:11:07Z,ydemir@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-127
+2026-12-08T11:12:28Z,amurphy@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-129
+2026-12-08T11:14:47Z,amurphy@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-129
+2026-12-08T11:15:28Z,ipetrov@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-117
+2026-12-08T11:16:57Z,rsantos@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-122
+2026-12-08T11:17:48Z,lmoreau@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-109
+2026-12-08T11:20:38Z,tshah@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-124
+2026-12-08T11:23:32Z,vlindqvist@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-125
+2026-12-08T11:27:24Z,lmeyer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-133
+2026-12-08T11:30:55Z,mng@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-134
+2026-12-08T11:38:33Z,mgarcia@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-101
+2026-12-08T11:51:29Z,mng@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-134
+2026-12-08T11:53:06Z,ohaddad@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-113
+2026-12-08T11:58:19Z,rwilson@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-106
+2026-12-08T12:02:53Z,wyoung@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-126
+2026-12-08T12:09:54Z,shaas@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-138
+2026-12-08T12:10:14Z,ohaddad@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-113
+2026-12-08T12:23:32Z,nkowalski@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-120
+2026-12-08T12:26:09Z,amurphy@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-129
+2026-12-08T12:27:57Z,tberg@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-139
+2026-12-08T12:28:43Z,tnguyen@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-102
+2026-12-08T12:32:17Z,jcarter@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-105
+2026-12-08T12:41:06Z,srossi@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-112
+2026-12-08T12:51:48Z,sreid@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-123
+2026-12-08T12:52:54Z,tnguyen@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-102
+2026-12-08T13:01:15Z,piyer@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-136
+2026-12-08T13:18:25Z,akhan@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-108
+2026-12-08T13:26:20Z,oprice@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-08T13:32:33Z,oprice@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-08T13:38:52Z,tberg@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-139
+2026-12-08T13:39:54Z,urao@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-140
+2026-12-08T13:49:02Z,piyer@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-136
+2026-12-08T13:49:40Z,urao@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-140
+2026-12-08T13:58:15Z,lmoreau@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-109
+2026-12-08T14:03:40Z,rwilson@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-106
+2026-12-08T14:07:53Z,lmeyer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-133
+2026-12-08T14:12:36Z,oprice@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-08T14:13:07Z,tshah@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-124
+2026-12-08T14:20:41Z,sreid@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-123
+2026-12-08T14:30:23Z,cmartin@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-114
+2026-12-08T14:32:47Z,bclarke@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-115
+2026-12-08T14:34:07Z,pdubois@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-121
+2026-12-08T14:40:04Z,wyoung@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-126
+2026-12-08T14:50:53Z,shaas@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-138
+2026-12-08T14:58:12Z,piyer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-136
+2026-12-08T15:11:14Z,lbrown@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-103
+2026-12-08T15:12:03Z,kokafor@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-107
+2026-12-08T15:17:02Z,ohaddad@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-113
+2026-12-08T15:17:22Z,kokafor@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-107
+2026-12-08T15:17:24Z,dpatel@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-104
+2026-12-08T15:19:27Z,hnovak@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-116
+2026-12-08T15:21:34Z,jlopez@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-118
+2026-12-08T15:22:05Z,srossi@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-112
+2026-12-08T15:26:24Z,urao@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-140
+2026-12-08T15:30:00Z,gkim@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-130
+2026-12-08T15:37:15Z,icosta@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-132
+2026-12-08T15:43:17Z,efischer@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-110
+2026-12-08T15:45:30Z,vlindqvist@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-125
+2026-12-08T15:57:34Z,akhan@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-108
+2026-12-08T15:59:42Z,ipetrov@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-117
+2026-12-08T16:03:24Z,kokafor@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-107
+2026-12-08T16:10:44Z,nkowalski@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-120
+2026-12-08T16:15:43Z,nsilva@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-111
+2026-12-08T16:21:50Z,amurphy@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-129
+2026-12-08T16:31:02Z,zevans@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-128
+2026-12-08T16:32:41Z,dpatel@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-104
+2026-12-08T16:33:05Z,nsilva@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-111
+2026-12-08T16:33:15Z,dpatel@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-104
+2026-12-08T16:39:26Z,mbianchi@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-119
+2026-12-08T16:46:06Z,oprice@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-08T16:52:20Z,zevans@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-128
+2026-12-08T21:15:33Z,mgarcia@northbridge.example,203.0.113.77,NL,Amsterdam,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (X11; Linux x86_64) Firefox/128.0,
+2026-12-09T07:00:12Z,mbianchi@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-119
+2026-12-09T07:01:48Z,wyoung@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-126
+2026-12-09T07:01:56Z,dpatel@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-104
+2026-12-09T07:04:03Z,efischer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-110
+2026-12-09T07:04:30Z,efischer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-110
+2026-12-09T07:05:05Z,ydemir@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-127
+2026-12-09T07:06:42Z,akhan@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-108
+2026-12-09T07:08:25Z,rwilson@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-106
+2026-12-09T07:14:18Z,sreid@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-123
+2026-12-09T07:30:20Z,bclarke@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-115
+2026-12-09T07:31:37Z,rsantos@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-122
+2026-12-09T07:32:30Z,kokafor@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-107
+2026-12-09T07:34:09Z,srossi@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-112
+2026-12-09T07:37:31Z,bclarke@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-115
+2026-12-09T07:42:47Z,akhan@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-108
+2026-12-09T07:46:52Z,oprice@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-09T07:48:30Z,mgarcia@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-101
+2026-12-09T07:57:29Z,oprice@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-09T07:58:31Z,tshah@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-124
+2026-12-09T08:02:44Z,dpatel@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-104
+2026-12-09T08:05:52Z,cmartin@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-114
+2026-12-09T08:11:30Z,nsilva@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-111
+2026-12-09T08:14:15Z,wyoung@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-126
+2026-12-09T08:16:37Z,hnovak@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-116
+2026-12-09T08:32:27Z,ohaddad@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-113
+2026-12-09T08:32:59Z,kokafor@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-107
+2026-12-09T08:38:11Z,hlaurent@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-131
+2026-12-09T08:57:38Z,pdubois@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-121
+2026-12-09T09:01:26Z,jlopez@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-118
+2026-12-09T09:04:15Z,shaas@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-138
+2026-12-09T09:05:29Z,shaas@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-138
+2026-12-09T09:09:20Z,mgarcia@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-101
+2026-12-09T09:12:41Z,piyer@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-136
+2026-12-09T09:17:18Z,zevans@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-128
+2026-12-09T09:32:05Z,rsantos@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-122
+2026-12-09T09:37:42Z,urao@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-140
+2026-12-09T09:39:14Z,lmoreau@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-109
+2026-12-09T09:41:41Z,srossi@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-112
+2026-12-09T09:46:07Z,ydemir@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-127
+2026-12-09T09:55:13Z,tnguyen@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-102
+2026-12-09T09:58:47Z,mgarcia@northbridge.example,203.0.113.77,NL,Amsterdam,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (X11; Linux x86_64) Firefox/128.0,
+2026-12-09T10:05:20Z,rwilson@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-106
+2026-12-09T10:14:53Z,efischer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-110
+2026-12-09T10:25:02Z,nsilva@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-111
+2026-12-09T10:41:52Z,rwalsh@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-137
+2026-12-09T10:44:24Z,hnovak@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-116
+2026-12-09T10:44:42Z,oprice@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-09T11:07:30Z,lbrown@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-103
+2026-12-09T11:14:23Z,bclarke@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-115
+2026-12-09T11:16:24Z,akhan@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-108
+2026-12-09T11:31:46Z,mgarcia@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-101
+2026-12-09T11:31:56Z,gkim@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-130
+2026-12-09T11:32:42Z,jcarter@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-105
+2026-12-09T11:39:06Z,nkowalski@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-120
+2026-12-09T11:42:43Z,jlopez@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-118
+2026-12-09T11:44:05Z,piyer@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-136
+2026-12-09T11:50:46Z,nsilva@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-111
+2026-12-09T11:51:37Z,jlopez@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-118
+2026-12-09T11:54:06Z,lmoreau@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-109
+2026-12-09T12:02:07Z,lbrown@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-103
+2026-12-09T12:06:44Z,kokafor@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-107
+2026-12-09T12:26:54Z,ohaddad@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-113
+2026-12-09T12:28:03Z,rwalsh@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-137
+2026-12-09T12:32:51Z,tberg@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-139
+2026-12-09T12:33:49Z,mbianchi@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-119
+2026-12-09T12:43:33Z,rwilson@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-106
+2026-12-09T12:49:48Z,urao@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-140
+2026-12-09T12:57:44Z,amurphy@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-129
+2026-12-09T13:00:47Z,shaas@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-138
+2026-12-09T13:04:31Z,tshah@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-124
+2026-12-09T13:04:33Z,amurphy@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-129
+2026-12-09T13:07:36Z,icosta@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-132
+2026-12-09T13:10:41Z,jcarter@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-105
+2026-12-09T13:21:39Z,gkim@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-130
+2026-12-09T13:22:29Z,mng@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-134
+2026-12-09T13:23:29Z,lbrown@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-103
+2026-12-09T13:26:43Z,lmeyer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-133
+2026-12-09T13:35:36Z,amurphy@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-129
+2026-12-09T13:40:15Z,nkowalski@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-120
+2026-12-09T13:44:01Z,ohaddad@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-113
+2026-12-09T13:46:54Z,lmeyer@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-133
+2026-12-09T13:47:17Z,lmoreau@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-109
+2026-12-09T14:05:57Z,sreid@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-123
+2026-12-09T14:15:53Z,piyer@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-136
+2026-12-09T14:20:41Z,ipetrov@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-117
+2026-12-09T14:27:49Z,tnguyen@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-102
+2026-12-09T14:31:27Z,oprice@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-09T14:35:32Z,rwalsh@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-137
+2026-12-09T14:38:46Z,lbrown@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-103
+2026-12-09T14:38:48Z,jcarter@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-105
+2026-12-09T14:40:39Z,vlindqvist@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-125
+2026-12-09T14:42:06Z,sreid@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-123
+2026-12-09T14:45:26Z,zevans@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-128
+2026-12-09T14:46:10Z,pdubois@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-121
+2026-12-09T14:48:16Z,vlindqvist@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-125
+2026-12-09T14:49:21Z,kokafor@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-107
+2026-12-09T14:52:43Z,cmartin@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-114
+2026-12-09T14:55:28Z,lmeyer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-133
+2026-12-09T15:03:42Z,mbianchi@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-119
+2026-12-09T15:05:15Z,lmoreau@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-109
+2026-12-09T15:08:12Z,akhan@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-108
+2026-12-09T15:17:40Z,vlindqvist@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-125
+2026-12-09T15:27:13Z,ipetrov@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-117
+2026-12-09T15:33:22Z,nkowalski@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-120
+2026-12-09T15:33:34Z,dpatel@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-104
+2026-12-09T15:37:01Z,ydemir@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-127
+2026-12-09T15:37:10Z,tberg@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-139
+2026-12-09T15:40:51Z,icosta@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-132
+2026-12-09T15:43:25Z,ipetrov@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-117
+2026-12-09T15:46:27Z,mng@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-134
+2026-12-09T15:50:13Z,rsantos@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-122
+2026-12-09T15:50:14Z,hlaurent@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-131
+2026-12-09T15:51:11Z,mgarcia@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-101
+2026-12-09T15:51:40Z,mng@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-134
+2026-12-09T15:55:46Z,zevans@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-128
+2026-12-09T15:56:04Z,icosta@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-132
+2026-12-09T15:56:08Z,hlaurent@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-131
+2026-12-09T15:58:34Z,pdubois@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-121
+2026-12-09T16:05:54Z,dpatel@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-104
+2026-12-09T16:06:18Z,hlaurent@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-131
+2026-12-09T16:08:55Z,bclarke@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-115
+2026-12-09T16:09:29Z,zevans@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-128
+2026-12-09T16:10:06Z,ydemir@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-127
+2026-12-09T16:13:40Z,jcarter@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-105
+2026-12-09T16:15:17Z,piyer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-136
+2026-12-09T16:23:24Z,cmartin@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-114
+2026-12-09T16:26:37Z,ipetrov@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-117
+2026-12-09T16:28:28Z,mng@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-134
+2026-12-09T16:48:13Z,wyoung@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-126
+2026-12-10T07:03:28Z,cmartin@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-114
+2026-12-10T07:06:45Z,urao@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-140
+2026-12-10T07:19:39Z,nkowalski@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-120
+2026-12-10T07:20:02Z,lmoreau@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-109
+2026-12-10T07:24:44Z,piyer@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-136
+2026-12-10T07:30:51Z,akhan@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-108
+2026-12-10T07:32:38Z,jcarter@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-105
+2026-12-10T07:40:34Z,tnguyen@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-102
+2026-12-10T07:46:39Z,pdubois@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-121
+2026-12-10T07:59:38Z,rsantos@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-122
+2026-12-10T08:07:45Z,tnguyen@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-102
+2026-12-10T08:15:46Z,zevans@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-128
+2026-12-10T08:22:11Z,zevans@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-128
+2026-12-10T08:23:55Z,kokafor@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-107
+2026-12-10T08:28:27Z,oprice@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-10T08:29:07Z,akhan@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-108
+2026-12-10T08:34:41Z,gkim@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-130
+2026-12-10T08:35:37Z,lmoreau@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-109
+2026-12-10T08:53:44Z,mgarcia@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-101
+2026-12-10T08:56:45Z,rwilson@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-106
+2026-12-10T09:11:01Z,urao@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-140
+2026-12-10T09:11:05Z,lmoreau@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-109
+2026-12-10T09:13:57Z,icosta@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-132
+2026-12-10T09:16:10Z,icosta@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-132
+2026-12-10T09:17:19Z,rwalsh@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-137
+2026-12-10T09:17:54Z,ipetrov@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-117
+2026-12-10T09:20:37Z,sreid@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-123
+2026-12-10T09:27:49Z,nkowalski@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-120
+2026-12-10T09:41:01Z,rsantos@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-122
+2026-12-10T09:45:34Z,tberg@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-139
+2026-12-10T09:55:35Z,sreid@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-123
+2026-12-10T09:58:29Z,mbianchi@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-119
+2026-12-10T10:00:20Z,mng@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-134
+2026-12-10T10:00:56Z,vlindqvist@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-125
+2026-12-10T10:14:45Z,ydemir@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-127
+2026-12-10T10:17:17Z,oprice@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-10T10:22:27Z,zevans@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-128
+2026-12-10T10:22:47Z,jlopez@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-118
+2026-12-10T10:25:16Z,bclarke@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-115
+2026-12-10T10:38:09Z,mbianchi@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-119
+2026-12-10T10:42:53Z,urao@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-140
+2026-12-10T10:52:51Z,sreid@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-123
+2026-12-10T10:55:13Z,srossi@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-112
+2026-12-10T11:02:56Z,mbianchi@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-119
+2026-12-10T11:04:19Z,ipetrov@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-117
+2026-12-10T11:13:20Z,cmartin@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-114
+2026-12-10T11:16:29Z,oprice@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-10T11:18:24Z,gkim@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-130
+2026-12-10T11:18:39Z,mgarcia@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-101
+2026-12-10T11:22:44Z,amurphy@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-129
+2026-12-10T11:26:53Z,nsilva@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-111
+2026-12-10T11:30:22Z,oprice@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-10T11:32:25Z,cmartin@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-114
+2026-12-10T11:37:08Z,mng@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-134
+2026-12-10T11:39:33Z,lbrown@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-103
+2026-12-10T11:45:59Z,amurphy@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-129
+2026-12-10T11:50:21Z,akhan@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-108
+2026-12-10T12:07:36Z,shaas@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-138
+2026-12-10T12:08:59Z,mng@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-134
+2026-12-10T12:13:05Z,zevans@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-128
+2026-12-10T12:13:11Z,rwalsh@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-137
+2026-12-10T12:13:22Z,jlopez@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-118
+2026-12-10T12:16:06Z,mng@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-134
+2026-12-10T12:19:20Z,nsilva@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-111
+2026-12-10T12:29:37Z,piyer@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-136
+2026-12-10T12:31:47Z,sreid@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-123
+2026-12-10T12:37:04Z,srossi@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-112
+2026-12-10T12:42:28Z,tberg@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-139
+2026-12-10T12:47:18Z,mgarcia@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-101
+2026-12-10T12:54:41Z,cmartin@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-114
+2026-12-10T12:58:00Z,shaas@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-138
+2026-12-10T13:06:55Z,efischer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-110
+2026-12-10T13:08:12Z,mgarcia@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-101
+2026-12-10T13:11:55Z,vlindqvist@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-125
+2026-12-10T13:12:01Z,ohaddad@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-113
+2026-12-10T13:12:14Z,ohaddad@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-113
+2026-12-10T13:12:24Z,hlaurent@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-131
+2026-12-10T13:17:49Z,jlopez@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-118
+2026-12-10T13:23:06Z,mbianchi@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-119
+2026-12-10T13:23:53Z,dpatel@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-104
+2026-12-10T13:27:11Z,tberg@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-139
+2026-12-10T13:28:03Z,kokafor@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-107
+2026-12-10T13:29:11Z,jcarter@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-105
+2026-12-10T13:31:36Z,wyoung@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-126
+2026-12-10T13:32:47Z,lmeyer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-133
+2026-12-10T13:41:27Z,hnovak@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-116
+2026-12-10T13:54:13Z,rsantos@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-122
+2026-12-10T13:54:41Z,icosta@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-132
+2026-12-10T14:07:16Z,urao@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-140
+2026-12-10T14:09:39Z,ydemir@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-127
+2026-12-10T14:10:18Z,piyer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-136
+2026-12-10T14:15:18Z,efischer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-110
+2026-12-10T14:19:57Z,tnguyen@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-102
+2026-12-10T14:20:59Z,shaas@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-138
+2026-12-10T14:28:25Z,wyoung@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-126
+2026-12-10T14:31:32Z,hnovak@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-116
+2026-12-10T14:42:31Z,amurphy@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-129
+2026-12-10T14:55:35Z,lmeyer@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-133
+2026-12-10T14:56:14Z,icosta@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-132
+2026-12-10T14:57:45Z,efischer@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-110
+2026-12-10T15:07:32Z,vlindqvist@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-125
+2026-12-10T15:10:34Z,gkim@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-130
+2026-12-10T15:16:48Z,pdubois@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-121
+2026-12-10T15:42:31Z,rwilson@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-106
+2026-12-10T15:47:25Z,tnguyen@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-102
+2026-12-10T15:48:14Z,shaas@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-138
+2026-12-10T15:54:29Z,zevans@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-128
+2026-12-10T16:01:42Z,jlopez@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-118
+2026-12-10T16:04:32Z,akhan@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-108
+2026-12-10T16:05:22Z,ohaddad@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-113
+2026-12-10T16:05:26Z,bclarke@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-115
+2026-12-10T16:10:17Z,vlindqvist@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-125
+2026-12-10T16:10:45Z,tshah@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-124
+2026-12-10T16:16:06Z,dpatel@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-104
+2026-12-10T16:16:06Z,amurphy@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-129
+2026-12-10T16:24:15Z,lbrown@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-103
+2026-12-10T16:27:00Z,ydemir@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-127
+2026-12-10T16:31:00Z,hlaurent@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-131
+2026-12-10T16:35:59Z,lmoreau@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-109
+2026-12-10T16:43:47Z,rsantos@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-122
+2026-12-10T16:47:06Z,tshah@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-124
+2026-12-10T16:51:05Z,ydemir@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-127
+2026-12-11T07:00:14Z,akhan@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-108
+2026-12-11T07:14:23Z,hnovak@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-116
+2026-12-11T07:24:07Z,mbianchi@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-119
+2026-12-11T07:24:28Z,gkim@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-130
+2026-12-11T07:26:37Z,zevans@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-128
+2026-12-11T07:28:22Z,gkim@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-130
+2026-12-11T07:29:05Z,hnovak@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-116
+2026-12-11T07:30:40Z,mng@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-134
+2026-12-11T07:31:40Z,oprice@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-11T07:32:32Z,lmoreau@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-109
+2026-12-11T07:35:00Z,kokafor@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-107
+2026-12-11T07:41:45Z,tnguyen@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-102
+2026-12-11T07:44:56Z,ipetrov@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-117
+2026-12-11T07:46:30Z,mgarcia@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-101
+2026-12-11T07:54:04Z,urao@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-140
+2026-12-11T08:13:50Z,rsantos@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-122
+2026-12-11T08:16:36Z,wyoung@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-126
+2026-12-11T08:23:20Z,jlopez@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-118
+2026-12-11T08:28:38Z,wyoung@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-126
+2026-12-11T08:30:13Z,pdubois@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-121
+2026-12-11T08:36:34Z,sreid@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-123
+2026-12-11T08:41:47Z,piyer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-136
+2026-12-11T08:49:28Z,nsilva@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-111
+2026-12-11T08:52:06Z,sreid@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-123
+2026-12-11T08:54:57Z,nkowalski@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-120
+2026-12-11T09:02:37Z,tnguyen@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-102
+2026-12-11T09:08:41Z,efischer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-110
+2026-12-11T09:10:30Z,jcarter@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-105
+2026-12-11T09:16:24Z,shaas@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-138
+2026-12-11T09:17:53Z,sreid@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-123
+2026-12-11T09:20:21Z,piyer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-136
+2026-12-11T09:20:38Z,ohaddad@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-113
+2026-12-11T09:24:22Z,tshah@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-124
+2026-12-11T09:31:55Z,dpatel@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-104
+2026-12-11T09:46:45Z,pdubois@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-121
+2026-12-11T09:51:52Z,bclarke@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-115
+2026-12-11T09:53:10Z,kokafor@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-107
+2026-12-11T09:53:53Z,icosta@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-132
+2026-12-11T10:05:25Z,amurphy@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-129
+2026-12-11T10:05:33Z,lmeyer@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-133
+2026-12-11T10:10:27Z,rwilson@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-106
+2026-12-11T10:11:03Z,oprice@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-11T10:17:00Z,jlopez@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-118
+2026-12-11T10:17:23Z,ydemir@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-127
+2026-12-11T10:25:18Z,nsilva@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-111
+2026-12-11T10:40:22Z,lbrown@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-103
+2026-12-11T10:44:08Z,cmartin@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-114
+2026-12-11T10:52:59Z,mbianchi@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-119
+2026-12-11T11:01:48Z,rsantos@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-122
+2026-12-11T11:09:54Z,nkowalski@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-120
+2026-12-11T11:19:55Z,urao@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-140
+2026-12-11T11:36:17Z,nsilva@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-111
+2026-12-11T11:39:17Z,ydemir@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-127
+2026-12-11T11:42:14Z,mbianchi@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-119
+2026-12-11T11:55:42Z,tberg@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-139
+2026-12-11T11:56:36Z,lmeyer@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-133
+2026-12-11T11:58:29Z,lmeyer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-133
+2026-12-11T12:03:57Z,akhan@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-108
+2026-12-11T12:05:01Z,jcarter@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-105
+2026-12-11T12:05:38Z,rwalsh@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Failure,Invalid password,Not reached,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-137
+2026-12-11T12:06:01Z,hlaurent@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-131
+2026-12-11T12:09:18Z,lmoreau@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-109
+2026-12-11T12:11:40Z,tnguyen@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-102
+2026-12-11T12:18:55Z,wyoung@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-126
+2026-12-11T12:36:52Z,gkim@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-130
+2026-12-11T12:37:57Z,nsilva@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-111
+2026-12-11T12:38:28Z,tberg@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-139
+2026-12-11T12:42:37Z,pdubois@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-121
+2026-12-11T12:44:22Z,icosta@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-132
+2026-12-11T12:50:39Z,rwilson@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-106
+2026-12-11T12:54:06Z,rwalsh@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-137
+2026-12-11T13:02:01Z,efischer@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-110
+2026-12-11T13:15:35Z,sreid@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-123
+2026-12-11T13:17:01Z,gkim@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-130
+2026-12-11T13:18:01Z,amurphy@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-129
+2026-12-11T13:24:46Z,lmeyer@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-133
+2026-12-11T13:33:35Z,mng@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-134
+2026-12-11T13:37:35Z,wyoung@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-126
+2026-12-11T13:39:34Z,zevans@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-128
+2026-12-11T13:41:24Z,pdubois@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-121
+2026-12-11T13:50:44Z,shaas@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-138
+2026-12-11T13:52:14Z,ipetrov@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-117
+2026-12-11T14:04:21Z,cmartin@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-114
+2026-12-11T14:05:11Z,urao@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-140
+2026-12-11T14:05:50Z,bclarke@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-115
+2026-12-11T14:08:44Z,srossi@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-112
+2026-12-11T14:18:37Z,icosta@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-132
+2026-12-11T14:29:26Z,rwalsh@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-137
+2026-12-11T14:36:05Z,lbrown@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-103
+2026-12-11T14:36:50Z,rwilson@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-106
+2026-12-11T14:42:55Z,bclarke@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-115
+2026-12-11T14:47:27Z,oprice@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-11T15:02:38Z,ydemir@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-127
+2026-12-11T15:06:31Z,akhan@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-108
+2026-12-11T15:07:17Z,rsantos@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-122
+2026-12-11T15:08:46Z,mgarcia@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-101
+2026-12-11T15:17:33Z,ohaddad@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-113
+2026-12-11T15:19:51Z,urao@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-140
+2026-12-11T15:20:07Z,lmoreau@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-109
+2026-12-11T15:24:21Z,icosta@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-132
+2026-12-11T15:32:57Z,tnguyen@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-102
+2026-12-11T15:38:13Z,ydemir@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-127
+2026-12-11T15:38:40Z,vlindqvist@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-125
+2026-12-11T15:44:13Z,amurphy@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-129
+2026-12-11T15:54:03Z,mgarcia@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-101
+2026-12-11T15:55:17Z,shaas@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-138
+2026-12-11T15:58:42Z,cmartin@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-114
+2026-12-11T16:06:28Z,hlaurent@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-131
+2026-12-11T16:09:07Z,ipetrov@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-117
+2026-12-11T16:10:43Z,lmoreau@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-109
+2026-12-11T16:16:38Z,nkowalski@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-120
+2026-12-11T16:29:02Z,oprice@northbridge.example,192.0.2.10,FR,Paris,Microsoft Teams,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-135
+2026-12-11T16:31:32Z,vlindqvist@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-125
+2026-12-11T16:43:51Z,srossi@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-112
+2026-12-11T16:48:10Z,amurphy@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-129
+2026-12-11T16:52:46Z,tshah@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-124
+2026-12-11T16:54:37Z,dpatel@northbridge.example,192.0.2.10,FR,Paris,Office 365 Exchange Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-104
+2026-12-11T16:59:56Z,bclarke@northbridge.example,192.0.2.10,FR,Paris,SharePoint Online,Success,,Satisfied by token,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0,NB-LT-115

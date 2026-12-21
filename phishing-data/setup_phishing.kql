@@ -1,0 +1,34 @@
+// SecTechMaster - Phishing Investigation Field Guide - KQL practice data setup
+// Run each command on its own (click inside it and press Shift+Enter), in order.
+
+.create-merge table EmailEvents (Timestamp:datetime, NetworkMessageId:string, InternetMessageId:string, SenderFromAddress:string, SenderFromDomain:string, SenderMailFromAddress:string, SenderMailFromDomain:string, SenderIPv4:string, RecipientEmailAddress:string, Subject:string, EmailDirection:string, DeliveryAction:string, DeliveryLocation:string, AuthSPF:string, AuthDKIM:string, AuthDMARC:string, UrlCount:int, AttachmentCount:int, AttachmentName:string, AttachmentSHA256:string, Url:string, ThreatTypes:string, UserReported:string)
+
+.set-or-replace EmailEvents <|
+    externaldata(Timestamp:datetime, NetworkMessageId:string, InternetMessageId:string, SenderFromAddress:string, SenderFromDomain:string, SenderMailFromAddress:string, SenderMailFromDomain:string, SenderIPv4:string, RecipientEmailAddress:string, Subject:string, EmailDirection:string, DeliveryAction:string, DeliveryLocation:string, AuthSPF:string, AuthDKIM:string, AuthDMARC:string, UrlCount:int, AttachmentCount:int, AttachmentName:string, AttachmentSHA256:string, Url:string, ThreatTypes:string, UserReported:string)
+    [h@"https://sectechmaster.com/phishing-data/EmailEvents.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table ProxyLogs (Timestamp:datetime, User:string, Device:string, SrcIP:string, Method:string, Url:string, Domain:string, Status:int, Action:string, Category:string)
+
+.set-or-replace ProxyLogs <|
+    externaldata(Timestamp:datetime, User:string, Device:string, SrcIP:string, Method:string, Url:string, Domain:string, Status:int, Action:string, Category:string)
+    [h@"https://sectechmaster.com/phishing-data/ProxyLogs.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table SignInLogs (Timestamp:datetime, User:string, IPAddress:string, Country:string, City:string, App:string, Result:string, FailureReason:string, MFA:string, UserAgent:string, Device:string)
+
+.set-or-replace SignInLogs <|
+    externaldata(Timestamp:datetime, User:string, IPAddress:string, Country:string, City:string, App:string, Result:string, FailureReason:string, MFA:string, UserAgent:string, Device:string)
+    [h@"https://sectechmaster.com/phishing-data/SignInLogs.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table MailboxAudit (Timestamp:datetime, User:string, Operation:string, ClientIP:string, Details:string)
+
+.set-or-replace MailboxAudit <|
+    externaldata(Timestamp:datetime, User:string, Operation:string, ClientIP:string, Details:string)
+    [h@"https://sectechmaster.com/phishing-data/MailboxAudit.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+// Check: EmailEvents 1,512 / ProxyLogs 6,506 / SignInLogs 613 / MailboxAudit 204
+union withsource=Table EmailEvents, ProxyLogs, SignInLogs, MailboxAudit
+| summarize count() by Table
