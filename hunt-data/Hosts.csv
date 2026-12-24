@@ -1,0 +1,45 @@
+Computer,Short,IP,User,Role,Department
+WS-001.vantor.example,WS-001,10.20.1.11,VANTOR\aross,Workstation,Finance
+WS-002.vantor.example,WS-002,10.20.1.12,VANTOR\bkent,Workstation,Engineering
+WS-003.vantor.example,WS-003,10.20.1.13,VANTOR\chale,Workstation,Sales
+WS-004.vantor.example,WS-004,10.20.1.14,VANTOR\dwong,Workstation,Operations
+WS-005.vantor.example,WS-005,10.20.1.15,VANTOR\elund,Workstation,HR
+WS-006.vantor.example,WS-006,10.20.1.16,VANTOR\fprice,Workstation,IT
+WS-007.vantor.example,WS-007,10.20.1.17,VANTOR\gburke,Workstation,Finance
+WS-008.vantor.example,WS-008,10.20.1.18,VANTOR\hgrant,Workstation,Engineering
+WS-009.vantor.example,WS-009,10.20.1.19,VANTOR\inovak,Workstation,Sales
+WS-010.vantor.example,WS-010,10.20.1.20,VANTOR\jshaw,Workstation,Operations
+WS-011.vantor.example,WS-011,10.20.1.21,VANTOR\kdoyle,Workstation,HR
+WS-012.vantor.example,WS-012,10.20.1.22,VANTOR\lmars,Workstation,IT
+WS-013.vantor.example,WS-013,10.20.1.23,VANTOR\mellis,Workstation,Finance
+WS-014.vantor.example,WS-014,10.20.1.24,VANTOR\nquinn,Workstation,Engineering
+WS-015.vantor.example,WS-015,10.20.1.25,VANTOR\ofrost,Workstation,Sales
+WS-016.vantor.example,WS-016,10.20.1.26,VANTOR\pmoss,Workstation,Operations
+WS-017.vantor.example,WS-017,10.20.1.27,VANTOR\qdale,Workstation,HR
+WS-018.vantor.example,WS-018,10.20.1.28,VANTOR\rfox,Workstation,IT
+WS-019.vantor.example,WS-019,10.20.1.29,VANTOR\lchen,Workstation,Finance
+WS-020.vantor.example,WS-020,10.20.1.30,VANTOR\sward,Workstation,Engineering
+WS-021.vantor.example,WS-021,10.20.1.31,VANTOR\tray,Workstation,Sales
+WS-022.vantor.example,WS-022,10.20.1.32,VANTOR\uaziz,Workstation,Operations
+WS-023.vantor.example,WS-023,10.20.1.33,VANTOR\vlowe,Workstation,HR
+WS-024.vantor.example,WS-024,10.20.1.34,VANTOR\whart,Workstation,IT
+WS-025.vantor.example,WS-025,10.20.1.35,VANTOR\xsola,Workstation,Finance
+WS-026.vantor.example,WS-026,10.20.1.36,VANTOR\ydiaz,Workstation,Engineering
+WS-027.vantor.example,WS-027,10.20.1.37,VANTOR\zpark,Workstation,Sales
+WS-028.vantor.example,WS-028,10.20.1.38,VANTOR\anadir,Workstation,Operations
+WS-029.vantor.example,WS-029,10.20.1.39,VANTOR\bcole,Workstation,HR
+WS-030.vantor.example,WS-030,10.20.1.40,VANTOR\cpike,Workstation,IT
+WS-031.vantor.example,WS-031,10.20.1.41,VANTOR\dmorgan,Workstation,IT
+WS-032.vantor.example,WS-032,10.20.1.42,VANTOR\eberg,Workstation,Engineering
+WS-033.vantor.example,WS-033,10.20.1.43,VANTOR\fadeyemi,Workstation,Sales
+WS-034.vantor.example,WS-034,10.20.1.44,VANTOR\grusso,Workstation,Operations
+WS-035.vantor.example,WS-035,10.20.1.45,VANTOR\hlee,Workstation,HR
+WS-036.vantor.example,WS-036,10.20.1.46,VANTOR\ikaur,Workstation,IT
+WS-037.vantor.example,WS-037,10.20.1.47,VANTOR\jvance,Workstation,Finance
+WS-038.vantor.example,WS-038,10.20.1.48,VANTOR\kito,Workstation,Engineering
+WS-039.vantor.example,WS-039,10.20.1.49,VANTOR\lbrook,Workstation,Sales
+WS-040.vantor.example,WS-040,10.20.1.50,VANTOR\msingh,Workstation,Operations
+DC01.vantor.example,DC01,10.20.0.10,NT AUTHORITY\SYSTEM,Domain controller,IT
+FS01.vantor.example,FS01,10.20.0.21,NT AUTHORITY\SYSTEM,File server,IT
+APP01.vantor.example,APP01,10.20.0.30,NT AUTHORITY\SYSTEM,Application server,IT
+SQL01.vantor.example,SQL01,10.20.0.40,NT AUTHORITY\SYSTEM,Database server,IT

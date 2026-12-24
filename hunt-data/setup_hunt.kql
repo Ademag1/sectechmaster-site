@@ -1,0 +1,62 @@
+// SecTechMaster - Threat Hunting for SOC Analysts - KQL practice data setup
+// Run each command on its own (click inside it and press Shift+Enter), in order.
+
+.create-merge table ProcessEvents (TimeGenerated:datetime, Computer:string, User:string, ProcessId:int, Image:string, CommandLine:string, ParentImage:string, SHA256:string, Signer:string, IntegrityLevel:string)
+
+.set-or-replace ProcessEvents <|
+    externaldata(TimeGenerated:datetime, Computer:string, User:string, ProcessId:int, Image:string, CommandLine:string, ParentImage:string, SHA256:string, Signer:string, IntegrityLevel:string)
+    [h@"https://sectechmaster.com/hunt-data/ProcessEvents.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table NetworkEvents (TimeGenerated:datetime, Computer:string, User:string, Image:string, SourceIp:string, DestinationIp:string, DestinationPort:int, DestinationHostname:string, Protocol:string, Initiated:string)
+
+.set-or-replace NetworkEvents <|
+    externaldata(TimeGenerated:datetime, Computer:string, User:string, Image:string, SourceIp:string, DestinationIp:string, DestinationPort:int, DestinationHostname:string, Protocol:string, Initiated:string)
+    [h@"https://sectechmaster.com/hunt-data/NetworkEvents.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table DnsEvents (TimeGenerated:datetime, Computer:string, Image:string, QueryName:string, QueryResults:string)
+
+.set-or-replace DnsEvents <|
+    externaldata(TimeGenerated:datetime, Computer:string, Image:string, QueryName:string, QueryResults:string)
+    [h@"https://sectechmaster.com/hunt-data/DnsEvents.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table ProcessAccessEvents (TimeGenerated:datetime, Computer:string, User:string, SourceImage:string, TargetImage:string, GrantedAccess:string)
+
+.set-or-replace ProcessAccessEvents <|
+    externaldata(TimeGenerated:datetime, Computer:string, User:string, SourceImage:string, TargetImage:string, GrantedAccess:string)
+    [h@"https://sectechmaster.com/hunt-data/ProcessAccessEvents.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table RegistryEvents (TimeGenerated:datetime, Computer:string, User:string, Image:string, TargetObject:string, Details:string)
+
+.set-or-replace RegistryEvents <|
+    externaldata(TimeGenerated:datetime, Computer:string, User:string, Image:string, TargetObject:string, Details:string)
+    [h@"https://sectechmaster.com/hunt-data/RegistryEvents.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table LogonEvents (TimeGenerated:datetime, Computer:string, EventID:int, TargetUser:string, LogonType:string, SourceIp:string, SourceComputer:string, AuthPackage:string, TargetServer:string)
+
+.set-or-replace LogonEvents <|
+    externaldata(TimeGenerated:datetime, Computer:string, EventID:int, TargetUser:string, LogonType:string, SourceIp:string, SourceComputer:string, AuthPackage:string, TargetServer:string)
+    [h@"https://sectechmaster.com/hunt-data/LogonEvents.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table PersistenceEvents (TimeGenerated:datetime, Computer:string, EventID:int, User:string, Name:string, Command:string)
+
+.set-or-replace PersistenceEvents <|
+    externaldata(TimeGenerated:datetime, Computer:string, EventID:int, User:string, Name:string, Command:string)
+    [h@"https://sectechmaster.com/hunt-data/PersistenceEvents.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table Hosts (Computer:string, Short:string, IP:string, User:string, Role:string, Department:string)
+
+.set-or-replace Hosts <|
+    externaldata(Computer:string, Short:string, IP:string, User:string, Role:string, Department:string)
+    [h@"https://sectechmaster.com/hunt-data/Hosts.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+// Check: ProcessEvents 9,845 / NetworkEvents 12,186 / DnsEvents 9,271 / ProcessAccessEvents 1,174 / RegistryEvents 10 / LogonEvents 823 / PersistenceEvents 42 / Hosts 44
+union withsource=Table ProcessEvents, NetworkEvents, DnsEvents, ProcessAccessEvents, RegistryEvents, LogonEvents, PersistenceEvents, Hosts
+| summarize count() by Table

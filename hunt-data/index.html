@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Threat Hunting practice data | SecTechMaster</title>
+<meta name="robots" content="noindex">
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 30%,#24163f,#120a22 60%,#080410);color:#efe9fb;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.card{max-width:540px;margin:24px;padding:32px;border:1px solid #8b5cf655;border-radius:14px;background:#170c30cc}
+.brand{font-weight:700}.brand b{color:#8b5cf6}
+h1{font-size:26px;margin:18px 0 6px}p{color:#d2c8ea;line-height:1.55}
+a.btn{display:inline-block;margin:10px 0 4px;padding:13px 20px;border-radius:9px;background:#8b5cf6;color:#ffffff;font-weight:700;text-decoration:none}
+a.alt{background:transparent;color:#8b5cf6;border:1px solid #8b5cf6}
+ul{color:#d2c8ea;line-height:1.7;padding-left:20px}small{color:#9a8cb5}
+</style></head><body><div class="card">
+<div class="brand">Sec<b>TechMaster</b></div>
+<h1>Threat Hunting for SOC Analysts</h1>
+<p>Practice data for every hunt in the book: two weeks of Sysmon-style endpoint data and Windows events from 44 hosts, with a host list.</p>
+<a class="btn" href="SecTechMaster_Hunting_Practice_Data.zip" download>Download everything (.zip)</a><br>
+<a class="btn alt" href="sectechmaster_hunt_data.tgz" download>Splunk app only (.tgz)</a><br>
+<a class="btn alt" href="setup_hunt.kql" download>KQL setup script only</a>
+<ul><li>Splunk: index soc_hunt, sourcetypes hunt:process, hunt:network, hunt:dns, hunt:access, hunt:registry, hunt:logon, hunt:persist, lookup vantor_hosts</li><li>KQL (Azure Data Explorer): tables ProcessEvents, NetworkEvents, DnsEvents, ProcessAccessEvents, RegistryEvents, LogonEvents, PersistenceEvents, Hosts</li><li>Vantor Labs, 9 to 22 November 2026, all times UTC</li></ul>
+<small>Fictional practice data for readers of the book. All companies, people, domains and addresses are invented and no malware is included; domains use .example and IPs come from documentation and test ranges.</small>
+</div></body></html>
