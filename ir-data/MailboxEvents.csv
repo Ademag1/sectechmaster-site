@@ -1,0 +1,43 @@
+TimeGenerated,UserPrincipalName,Operation,Details,ClientIP
+2026-12-07T06:00:00Z,kpatel@harrowpike.example,MailItemsAccessed,Items=40; Folder=Inbox; Client=Outlook,198.18.10.5
+2026-12-07T11:02:00Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from tokafor@harrowpike.example",198.18.10.5
+2026-12-07T11:02:01Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from mbell@harrowpike.example",198.18.10.5
+2026-12-07T11:02:02Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from asaunders@harrowpike.example",198.18.10.5
+2026-12-07T11:02:03Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from dgreen@harrowpike.example",198.18.10.5
+2026-12-07T11:02:04Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from pchan@harrowpike.example",198.18.10.5
+2026-12-07T11:02:05Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from fshaw@harrowpike.example",198.18.10.5
+2026-12-07T11:02:06Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from wnolan@harrowpike.example",198.18.10.5
+2026-12-07T11:02:07Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from mgray@harrowpike.example",198.18.10.5
+2026-12-07T11:02:08Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from vgrant@harrowpike.example",198.18.10.5
+2026-12-07T11:02:09Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from tlamb@harrowpike.example",198.18.10.5
+2026-12-07T11:02:10Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from sking@harrowpike.example",198.18.10.5
+2026-12-07T11:02:11Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from dreid@harrowpike.example",198.18.10.5
+2026-12-07T11:02:12Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from pburke@harrowpike.example",198.18.10.5
+2026-12-07T11:02:13Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from gholt@harrowpike.example",198.18.10.5
+2026-12-07T11:02:14Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from sdunn@harrowpike.example",198.18.10.5
+2026-12-07T11:02:15Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from fwalsh@harrowpike.example",198.18.10.5
+2026-12-07T11:02:16Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from whart@harrowpike.example",198.18.10.5
+2026-12-07T11:02:17Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from tlowe@harrowpike.example",198.18.10.5
+2026-12-07T11:02:18Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from jharlow@harrowpike.example",198.18.10.5
+2026-12-07T11:02:19Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from hvance@harrowpike.example",198.18.10.5
+2026-12-07T11:02:20Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from kyoung@harrowpike.example",198.18.10.5
+2026-12-07T11:02:21Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from yjensen@harrowpike.example",198.18.10.5
+2026-12-07T11:02:22Z,kpatel@harrowpike.example,SoftDelete (purge),"Purged message ""Harrow & Pike: Q4 rate card shared with you"" from iclarke@harrowpike.example",198.18.10.5
+2026-12-07T12:53:00Z,zkerr@harrowpike.example,New-InboxRule,"Name=""Freight news""; From=""news@logisticsweekly.example""; MoveToFolder=""News""",198.18.10.5
+2026-12-07T14:18:33Z,tokafor@harrowpike.example,New-InboxRule,"Name="".""; SubjectOrBodyContainsWords=""bank,payment,remittance,invoice""; MoveToFolder=""RSS Feeds""; MarkAsRead=True",203.0.113.77
+2026-12-07T14:25:00Z,tokafor@harrowpike.example,MailItemsAccessed,"Items=312; Folder=Inbox,Sent Items; Client=OWA",203.0.113.77
+2026-12-07T16:40:00Z,tokafor@harrowpike.example,MailItemsAccessed,Items=145; Folder=Inbox; Client=OWA,203.0.113.77
+2026-12-08T06:00:00Z,kpatel@harrowpike.example,MailItemsAccessed,Items=40; Folder=Inbox; Client=Outlook,198.18.10.5
+2026-12-08T12:17:00Z,wnolan@harrowpike.example,New-InboxRule,"Name=""TMS reports""; From=""noreply@tms.freightsoft.example""; MoveToFolder=""News""",198.18.10.5
+2026-12-08T13:30:06Z,tokafor@harrowpike.example,MoveToFolder (rule),"Message ""RE: Updated bank details for December invoices"" from accounts@bramley-foods.example moved to RSS Feeds by rule "".""",203.0.113.77
+2026-12-08T14:07:00Z,mbell@harrowpike.example,New-InboxRule,"Name=""Freight news""; From=""news@logisticsweekly.example""; MoveToFolder=""News""",198.18.10.5
+2026-12-09T06:00:00Z,kpatel@harrowpike.example,MailItemsAccessed,Items=40; Folder=Inbox; Client=Outlook,198.18.10.5
+2026-12-09T08:10:00Z,hbyrne@harrowpike.example,New-InboxRule,"Name=""Newsletters""; From=""news@logisticsweekly.example""; MoveToFolder=""Reports""",198.18.10.5
+2026-12-09T09:12:01Z,tokafor@harrowpike.example,MoveToFolder (rule),"Message ""RE: Updated bank details for December invoices"" from finance@castell-retail.example moved to RSS Feeds by rule "".""",203.0.113.77
+2026-12-09T11:08:00Z,lford@harrowpike.example,New-InboxRule,"Name=""Freight news""; From=""news@logisticsweekly.example""; MoveToFolder=""News""",198.18.10.5
+2026-12-10T06:00:00Z,kpatel@harrowpike.example,MailItemsAccessed,Items=40; Folder=Inbox; Client=Outlook,198.18.10.5
+2026-12-10T09:38:00Z,estone@harrowpike.example,New-InboxRule,"Name=""Freight news""; From=""news@logisticsweekly.example""; MoveToFolder=""Reports""",198.18.10.5
+2026-12-11T06:00:00Z,kpatel@harrowpike.example,MailItemsAccessed,Items=40; Folder=Inbox; Client=Outlook,198.18.10.5
+2026-12-11T08:22:00Z,lwhite@harrowpike.example,Revoke sessions,All refresh tokens revoked by aholt,198.18.10.5
+2026-12-11T10:12:00Z,yjensen@harrowpike.example,New-InboxRule,"Name=""Freight news""; From=""noreply@tms.freightsoft.example""; MoveToFolder=""Reports""",198.18.10.5
+2026-12-11T11:21:00Z,rcole@harrowpike.example,New-InboxRule,"Name=""Freight news""; From=""news@logisticsweekly.example""; MoveToFolder=""Reports""",198.18.10.5

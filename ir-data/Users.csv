@@ -1,0 +1,52 @@
+UserPrincipalName,User,DisplayName,Department,Device,DeviceIp,Title,Status
+asaunders@harrowpike.example,asaunders,Alice Saunders,Operations,WS-001,10.30.1.11,Operations staff,Active
+bhughes@harrowpike.example,bhughes,Ben Hughes,Sales,WS-002,10.30.1.12,Sales staff,Active
+cmoore@harrowpike.example,cmoore,Clara Moore,Finance,WS-003,10.30.1.13,Accounts Payable,Active
+dgreen@harrowpike.example,dgreen,Dan Green,Customer Service,WS-004,10.30.1.14,Customer Service staff,Active
+efraser@harrowpike.example,efraser,Ella Fraser,HR,WS-005,10.30.1.15,HR staff,Active
+fwalsh@harrowpike.example,fwalsh,Finn Walsh,Warehouse,WS-006,10.30.1.16,Warehouse staff,Active
+gholt@harrowpike.example,gholt,Grace Holt,Operations,WS-007,10.30.1.17,Operations staff,Active
+hbyrne@harrowpike.example,hbyrne,Harry Byrne,Sales,WS-008,10.30.1.18,Sales staff,Active
+iclarke@harrowpike.example,iclarke,Isla Clarke,Finance,WS-009,10.30.1.19,Accounts Payable,Active
+jdoyle@harrowpike.example,jdoyle,Jack Doyle,Customer Service,WS-010,10.30.1.20,Customer Service staff,Active
+kevans@harrowpike.example,kevans,Kate Evans,HR,WS-011,10.30.1.21,HR staff,Active
+lford@harrowpike.example,lford,Leo Ford,Warehouse,WS-012,10.30.1.22,Warehouse staff,Active
+mgray@harrowpike.example,mgray,Mia Gray,Operations,WS-013,10.30.1.23,Operations staff,Active
+nhill@harrowpike.example,nhill,Noah Hill,Sales,WS-014,10.30.1.24,Sales staff,Active
+oirwin@harrowpike.example,oirwin,Olive Irwin,Finance,WS-015,10.30.1.25,Accounts Payable,Active
+pchan@harrowpike.example,pchan,Priya Chan,Customer Service,WS-016,10.30.1.26,Customer Service staff,Active
+rjones@harrowpike.example,rjones,Rose Jones,HR,WS-017,10.30.1.27,HR staff,Active
+sking@harrowpike.example,sking,Sam King,Warehouse,WS-018,10.30.1.28,Warehouse staff,Active
+tlamb@harrowpike.example,tlamb,Tara Lamb,Operations,WS-019,10.30.1.29,Operations staff,Active
+tlowe@harrowpike.example,tlowe,Tom Lowe,Sales,WS-020,10.30.1.30,Sales staff,Active
+umarsh@harrowpike.example,umarsh,Una Marsh,Finance,WS-021,10.30.1.31,Accounts Payable,Active
+tokafor@harrowpike.example,tokafor,Tunde Okafor,Finance,WS-022,10.30.1.32,Accounts Payable,Active
+wnolan@harrowpike.example,wnolan,Wendy Nolan,HR,WS-023,10.30.1.33,HR staff,Active
+mbell@harrowpike.example,mbell,Megan Bell,Sales,WS-024,10.30.1.34,Sales staff,Active
+zowen@harrowpike.example,zowen,Zoe Owen,Operations,WS-025,10.30.1.35,Operations staff,Active
+rnash@harrowpike.example,rnash,Ryan Nash,Operations,WS-026,10.30.1.36,Operations staff,Active
+bprice@harrowpike.example,bprice,Bea Price,Finance,WS-027,10.30.1.37,Accounts Payable,Active
+cquinn@harrowpike.example,cquinn,Carl Quinn,Customer Service,WS-028,10.30.1.38,Customer Service staff,Active
+dreid@harrowpike.example,dreid,Dina Reid,HR,WS-029,10.30.1.39,HR staff,Active
+estone@harrowpike.example,estone,Ed Stone,Warehouse,WS-030,10.30.1.40,Warehouse staff,Active
+fshaw@harrowpike.example,fshaw,Fay Shaw,Operations,WS-031,10.30.1.41,Operations staff,Active
+gturner@harrowpike.example,gturner,Gus Turner,Sales,WS-032,10.30.1.42,Sales staff,Active
+hvance@harrowpike.example,hvance,Hana Vance,Finance,WS-033,10.30.1.43,Accounts Payable,Active
+iwebb@harrowpike.example,iwebb,Ian Webb,Customer Service,WS-034,10.30.1.44,Customer Service staff,Active
+jharlow@harrowpike.example,jharlow,Jamie Harlow,Sales,WS-035,10.30.1.45,Sales staff,Leaving 18 Dec 2026
+kyoung@harrowpike.example,kyoung,Kai Young,Warehouse,WS-036,10.30.1.46,Warehouse staff,Active
+lwhite@harrowpike.example,lwhite,Laura White,Operations,LT-044,10.30.1.47,Operations staff,Active
+mali@harrowpike.example,mali,Max Ali,Sales,WS-038,10.30.1.48,Sales staff,Active
+kpatel@harrowpike.example,kpatel,Kiran Patel,IT,WS-039,10.30.1.49,IT Administrator,Active
+oross@harrowpike.example,oross,Oscar Ross,Customer Service,WS-040,10.30.1.50,Customer Service staff,Active
+pburke@harrowpike.example,pburke,Pia Burke,HR,WS-041,10.30.1.51,HR staff,Active
+rcole@harrowpike.example,rcole,Ravi Cole,Warehouse,WS-042,10.30.1.52,Warehouse staff,Active
+sdunn@harrowpike.example,sdunn,Sara Dunn,Operations,WS-043,10.30.1.53,Operations staff,Active
+tellis@harrowpike.example,tellis,Theo Ellis,Sales,WS-044,10.30.1.54,Sales staff,Active
+ufox@harrowpike.example,ufox,Uma Fox,Finance,WS-045,10.30.1.55,Accounts Payable,Active
+vgrant@harrowpike.example,vgrant,Vera Grant,Customer Service,WS-046,10.30.1.56,Customer Service staff,Active
+whart@harrowpike.example,whart,Will Hart,HR,WS-047,10.30.1.57,HR staff,Active
+xives@harrowpike.example,xives,Xena Ives,Warehouse,WS-048,10.30.1.58,Warehouse staff,Active
+yjensen@harrowpike.example,yjensen,Yan Jensen,Operations,WS-049,10.30.1.59,Operations staff,Active
+zkerr@harrowpike.example,zkerr,Zara Kerr,Sales,WS-050,10.30.1.60,Sales staff,Active
+svc-backup@harrowpike.example,svc-backup,Backup service account,IT,,,Service account (Domain Admins),Active
