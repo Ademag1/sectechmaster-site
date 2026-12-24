@@ -1,0 +1,74 @@
+TimeGenerated,OperationName,Category,Result,InitiatedByUser,InitiatedByIP,TargetName,TargetType,ModifiedProperties,AdditionalDetails,CorrelationId
+2026-11-30T09:03:42Z,Reset user password,UserManagement,success,mroux@calderfinch.example,192.0.2.10,mroux@calderfinch.example,User,,,9bb8fe71-9962-64ef-370d-ffa167b5be67
+2026-11-30T09:10:00Z,Add member to role completed (PIM activation),RoleManagement,success,mroux@calderfinch.example,192.0.2.10,mroux@calderfinch.example,User,Role: Global Administrator; Duration: 2 hours,,4970aa9f-da39-4439-cda1-d87f06475118
+2026-11-30T09:35:31Z,Reset user password,UserManagement,success,mroux@calderfinch.example,192.0.2.10,afrancois@calderfinch.example,User,,,88da61ef-101f-deb3-31f1-978121722c1e
+2026-11-30T10:06:22Z,Update user,UserManagement,success,jlefevre@calderfinch.example,192.0.2.10,gwhite@calderfinch.example,User,,,bb6ab581-892c-4946-0cfe-3785270c8838
+2026-11-30T10:31:32Z,Add member to group,UserManagement,success,mroux@calderfinch.example,192.0.2.10,obaker@calderfinch.example,User,,,f2af5fa0-306a-01da-3b78-f5df9c39b58e
+2026-11-30T10:58:51Z,Update group,UserManagement,success,jlefevre@calderfinch.example,192.0.2.10,pmuller@calderfinch.example,User,,,b2c1b43f-3bb6-4621-fe88-ff86e68a08b8
+2026-11-30T11:10:00Z,Remove member from role completed (PIM activation expired),RoleManagement,success,MS-PIM,,mroux@calderfinch.example,User,Role: Global Administrator,,9dfa5ee7-003b-d37b-55db-68c03d6432a5
+2026-11-30T12:47:01Z,Add member to group,UserManagement,success,mroux@calderfinch.example,192.0.2.10,ebertin@calderfinch.example,User,,,8c58a46b-c1d5-90e7-b45e-245f55c7a26f
+2026-11-30T13:11:18Z,Add member to group,GroupManagement,success,jlefevre@calderfinch.example,192.0.2.10,lward@calderfinch.example,User,,,6d977fe4-7dd4-6ba3-ecb4-e66e0da4228a
+2026-11-30T13:13:23Z,Update group,GroupManagement,success,jlefevre@calderfinch.example,192.0.2.10,mmercier@calderfinch.example,User,,,31f35c73-6a02-604d-626f-6998943e30a7
+2026-11-30T13:52:25Z,Update user,GroupManagement,success,mroux@calderfinch.example,192.0.2.10,fjackson@calderfinch.example,User,,,2641716d-7cef-a6dc-4732-16926312d5db
+2026-11-30T14:07:10Z,Reset user password,GroupManagement,success,jlefevre@calderfinch.example,192.0.2.10,cgirard@calderfinch.example,User,,,b6efb7c4-46c2-175b-a05d-379c522487dd
+2026-11-30T15:18:59Z,Reset user password,UserManagement,success,jlefevre@calderfinch.example,192.0.2.10,mroux@calderfinch.example,User,,,0882b843-c3ed-0534-c8de-e997793c6354
+2026-11-30T15:47:15Z,Reset user password,GroupManagement,success,jlefevre@calderfinch.example,192.0.2.10,mmercier@calderfinch.example,User,,,ba440b43-f9b7-e790-f980-4754fa1fbd08
+2026-12-01T09:00:26Z,Reset user password,GroupManagement,success,jlefevre@calderfinch.example,192.0.2.10,apatel@calderfinch.example,User,,,5a1b97a2-fa14-d799-9ab9-7c329e556f2e
+2026-12-01T09:09:50Z,Add member to group,GroupManagement,success,jlefevre@calderfinch.example,192.0.2.10,pcooper@calderfinch.example,User,,,30aa6e7c-bfa1-c499-e802-19dac2ec4470
+2026-12-01T09:32:39Z,Update group,UserManagement,success,jlefevre@calderfinch.example,192.0.2.10,nrousseau@calderfinch.example,User,,,acfdfa7b-8bc2-281a-e10f-92ebc521b63e
+2026-12-01T09:51:30Z,Reset user password,UserManagement,success,mroux@calderfinch.example,192.0.2.10,gwhite@calderfinch.example,User,,,85741280-3d03-59dc-3ad3-a977c51e402a
+2026-12-01T09:58:32Z,Add member to group,GroupManagement,success,mroux@calderfinch.example,192.0.2.10,ohughes@calderfinch.example,User,,,51681687-25bd-03c8-ecab-0c7df117c11e
+2026-12-01T10:14:00Z,Consent to application,ApplicationManagement,success,mroux@calderfinch.example,192.0.2.10,Zoom,ServicePrincipal,"ConsentType: AllPrincipals (admin consent); Permissions: User.Read, Calendars.ReadWrite",AppOwnerTenantId: verified publisher,be51b009-0322-77aa-d03a-eb9cd5b2b2f2
+2026-12-01T10:37:51Z,Add member to group,GroupManagement,success,jlefevre@calderfinch.example,192.0.2.10,dking@calderfinch.example,User,,,2cc79f0e-c926-47dc-816c-afad148a5c30
+2026-12-01T11:25:59Z,Update group,GroupManagement,success,mroux@calderfinch.example,192.0.2.10,ngauthier@calderfinch.example,User,,,37d6743e-ba8a-ca82-12b6-525fc93f37d3
+2026-12-01T11:37:05Z,Update group,UserManagement,success,mroux@calderfinch.example,192.0.2.10,fjackson@calderfinch.example,User,,,fea5be96-64d8-e36b-f001-157da1b9fb9a
+2026-12-01T13:40:24Z,Add member to group,UserManagement,success,mroux@calderfinch.example,192.0.2.10,ebertin@calderfinch.example,User,,,1f8d1093-87c7-e6c8-9520-705f045c2e77
+2026-12-01T13:44:24Z,Add member to group,GroupManagement,success,mroux@calderfinch.example,192.0.2.10,ohughes@calderfinch.example,User,,,9dc69eda-0edf-2290-bc6f-06f8d6b880c9
+2026-12-01T14:52:12Z,Update user,GroupManagement,success,mroux@calderfinch.example,192.0.2.10,apatel@calderfinch.example,User,,,a60e86db-b31b-f698-660d-77392f1dd1ed
+2026-12-01T15:23:56Z,Update user,GroupManagement,success,mroux@calderfinch.example,192.0.2.10,mthomas@calderfinch.example,User,,,0d681a20-880e-e030-7d30-8591c81e4360
+2026-12-02T09:13:00Z,Add member to role completed (PIM activation),RoleManagement,success,mroux@calderfinch.example,192.0.2.10,mroux@calderfinch.example,User,Role: Global Administrator; Duration: 2 hours,,f9518052-9ba9-ccd7-2b12-c0c23890d796
+2026-12-02T09:29:07Z,Update user,UserManagement,success,jlefevre@calderfinch.example,192.0.2.10,tmorin@calderfinch.example,User,,,275e86df-3971-c74b-8509-4a18d6803256
+2026-12-02T09:55:12Z,Reset user password,GroupManagement,success,jlefevre@calderfinch.example,192.0.2.10,jblanc@calderfinch.example,User,,,5a0abc40-0425-a126-944a-591ecc550c71
+2026-12-02T10:12:40Z,Consent to application,ApplicationManagement,success,pgarnier@calderfinch.example,192.0.2.10,DocuView Pro,ServicePrincipal,"ConsentType: Principal (user consent); Permissions: Mail.Read, Files.Read.All, offline_access, User.Read",AppId: b4f7c2d1-6a3e-4f9b-9c1d-2e8a7f5b3c90; Publisher: unverified,50f06c65-fd69-d702-efff-f16f26f13c93
+2026-12-02T10:12:41Z,Add delegated permission grant,ApplicationManagement,success,pgarnier@calderfinch.example,,Microsoft Graph,ServicePrincipal,Mail.Read Files.Read.All offline_access User.Read,,6032f457-a4da-8413-3834-ddca7f698eb4
+2026-12-02T10:23:49Z,Update group,GroupManagement,success,mroux@calderfinch.example,192.0.2.10,ngauthier@calderfinch.example,User,,,c5d88be5-85b9-41cb-ffd2-5603c5c58d34
+2026-12-02T10:48:42Z,Add member to group,UserManagement,success,jlefevre@calderfinch.example,192.0.2.10,gbrown@calderfinch.example,User,,,cde296ad-5285-d959-a7a7-81229ac76964
+2026-12-02T11:08:43Z,Reset user password,GroupManagement,success,jlefevre@calderfinch.example,192.0.2.10,lward@calderfinch.example,User,,,6088f83f-b57d-05cf-d943-b99410b9b5a2
+2026-12-02T11:13:00Z,Remove member from role completed (PIM activation expired),RoleManagement,success,MS-PIM,,mroux@calderfinch.example,User,Role: Global Administrator,,0efdba53-9c28-5f90-7197-4a9db0186b01
+2026-12-02T12:35:32Z,Update group,UserManagement,success,mroux@calderfinch.example,192.0.2.10,landre@calderfinch.example,User,,,ddb76f5e-3a0b-b86c-6a39-b75e88d77b9a
+2026-12-02T12:50:20Z,Update user,UserManagement,success,mroux@calderfinch.example,192.0.2.10,ebertin@calderfinch.example,User,,,5f502fb3-cbb7-2950-aae7-f73eb9cb0e98
+2026-12-02T13:34:28Z,Update user,GroupManagement,success,jlefevre@calderfinch.example,192.0.2.10,landre@calderfinch.example,User,,,bb57346b-f306-2e10-ad2b-002e29dc28a2
+2026-12-02T13:54:56Z,Add member to group,GroupManagement,success,jlefevre@calderfinch.example,192.0.2.10,ivincent@calderfinch.example,User,,,fb835e1c-3d7c-9cea-81e6-91e2e8b41e3f
+2026-12-02T14:05:09Z,Add member to role,RoleManagement,success,jlefevre@calderfinch.example,198.51.100.77,tmorel@calderfinch.example,User,Role.DisplayName: Global Administrator,,f54a4fe0-bf25-27f9-75f8-42ccd64952ea
+2026-12-02T14:09:21Z,Add member to group,GroupManagement,success,jlefevre@calderfinch.example,198.51.100.77,tmorel@calderfinch.example,User,Group.DisplayName: CA-Exclusions-BreakGlass,,617424c1-1c07-f9b4-8e9f-d7de4f6a9acc
+2026-12-02T14:12:49Z,Update conditional access policy,Policy,success,jlefevre@calderfinch.example,198.51.100.77,Require MFA for all users,Policy,Conditions.Users.ExcludeGroups: added CA-Exclusions-BreakGlass,,3e153c77-7e7d-c529-14a0-fb4a2ffdf28a
+2026-12-02T14:19:12Z,Add service principal credentials,ApplicationManagement,success,jlefevre@calderfinch.example,198.51.100.77,HR-Sync,ServicePrincipal,"KeyCredentials: new client secret, valid 2 years",,d46c3c48-2ce6-2f51-5295-7b891daca28d
+2026-12-02T15:41:56Z,Add member to group,GroupManagement,success,mroux@calderfinch.example,192.0.2.10,escott@calderfinch.example,User,,,42535c98-7b75-84d2-be69-375f4db73b80
+2026-12-02T15:44:58Z,Add member to group,UserManagement,success,mroux@calderfinch.example,192.0.2.10,tmorel@calderfinch.example,User,,,1a7a620d-cbb7-d128-1834-1ffc9f745a06
+2026-12-02T15:56:40Z,Add member to group,GroupManagement,success,mroux@calderfinch.example,192.0.2.10,tmorin@calderfinch.example,User,,,eb0aa50b-4ffc-c944-3c8c-e21d8c922bbc
+2026-12-03T09:09:34Z,Update group,UserManagement,success,mroux@calderfinch.example,192.0.2.10,abarre@calderfinch.example,User,,,54008c10-075c-bb94-83f2-bc3f5596c8b0
+2026-12-03T11:07:13Z,Update group,UserManagement,success,jlefevre@calderfinch.example,192.0.2.10,hjones@calderfinch.example,User,,,9f1f6f31-a2b0-437d-eced-ba13513258f2
+2026-12-03T11:36:22Z,Add member to group,GroupManagement,success,mroux@calderfinch.example,192.0.2.10,tmorel@calderfinch.example,User,,,ed03c4a5-75b4-e63d-e37f-a0904d98b3eb
+2026-12-03T12:12:06Z,Update group,UserManagement,success,mroux@calderfinch.example,192.0.2.10,cgirard@calderfinch.example,User,,,3ac2ffb9-0f4b-2fa2-ab22-b10eff8312c7
+2026-12-03T13:08:29Z,Add member to group,UserManagement,success,jlefevre@calderfinch.example,192.0.2.10,sdupont@calderfinch.example,User,,,7e1693e0-9d40-0e8e-82ea-ba46aae9eee5
+2026-12-03T13:22:39Z,Add member to group,GroupManagement,success,jlefevre@calderfinch.example,192.0.2.10,erobin@calderfinch.example,User,,,8b68e8a4-684c-3314-74f2-0c29fdf475dd
+2026-12-03T14:04:28Z,Add member to group,GroupManagement,success,jlefevre@calderfinch.example,192.0.2.10,nrousseau@calderfinch.example,User,,,6f324d20-ac27-39a3-2b22-eeedc64ddc8a
+2026-12-03T14:12:11Z,Update user,GroupManagement,success,jlefevre@calderfinch.example,192.0.2.10,pcooper@calderfinch.example,User,,,39149b91-3f89-a282-6c45-6cc732fd8b1d
+2026-12-03T14:38:27Z,Reset user password,UserManagement,success,jlefevre@calderfinch.example,192.0.2.10,zchevalier@calderfinch.example,User,,,34559e5b-1be9-2bdb-c15a-2b2e108681eb
+2026-12-03T14:44:39Z,Reset user password,UserManagement,success,mroux@calderfinch.example,192.0.2.10,hlambert@calderfinch.example,User,,,538af5ef-7d12-fbd5-9189-352eea8b2a2c
+2026-12-03T14:59:12Z,Reset user password,UserManagement,success,mroux@calderfinch.example,192.0.2.10,apatel@calderfinch.example,User,,,2f553127-0c89-eaab-7443-c5a9a6d01e8c
+2026-12-03T15:57:54Z,Add member to group,GroupManagement,success,jlefevre@calderfinch.example,192.0.2.10,hlambert@calderfinch.example,User,,,0ad99cc8-f7b7-db88-fa93-58e02ff7e200
+2026-12-04T09:05:00Z,Add member to role completed (PIM activation),RoleManagement,success,mroux@calderfinch.example,192.0.2.10,mroux@calderfinch.example,User,Role: Global Administrator; Duration: 2 hours,,6d79d9de-368f-b26c-7e52-bb8d3af7ffa8
+2026-12-04T09:26:35Z,Update group,GroupManagement,success,mroux@calderfinch.example,192.0.2.10,lfontaine@calderfinch.example,User,,,eb0d1015-fc1b-f9ac-5372-0e32abaf3758
+2026-12-04T10:30:39Z,Update user,GroupManagement,success,jlefevre@calderfinch.example,192.0.2.10,jlefevre@calderfinch.example,User,,,df5019ca-3842-6d21-db9f-a1ae86915dd1
+2026-12-04T11:05:00Z,Remove member from role completed (PIM activation expired),RoleManagement,success,MS-PIM,,mroux@calderfinch.example,User,Role: Global Administrator,,683c9a97-751b-ff6e-1447-ab2615e62a17
+2026-12-04T11:09:22Z,Reset user password,UserManagement,success,jlefevre@calderfinch.example,192.0.2.10,jlefevre@calderfinch.example,User,,,882ac814-becf-c6dc-b060-63ff3e4a8d0a
+2026-12-04T11:59:58Z,Add member to group,GroupManagement,success,jlefevre@calderfinch.example,192.0.2.10,mmercier@calderfinch.example,User,,,49303497-83a1-2434-2a7c-e795c56087cd
+2026-12-04T12:39:46Z,Reset user password,GroupManagement,success,mroux@calderfinch.example,192.0.2.10,fjackson@calderfinch.example,User,,,a923d30d-e580-080b-daf6-8f0b7da4ff63
+2026-12-04T12:41:00Z,Add member to group,UserManagement,success,mroux@calderfinch.example,192.0.2.10,lward@calderfinch.example,User,,,313ba049-d287-1b60-1799-814a801213d1
+2026-12-04T12:42:04Z,Reset user password,UserManagement,success,mroux@calderfinch.example,192.0.2.10,mmercier@calderfinch.example,User,,,a851c9ae-724f-f793-4ec3-02c4ab32d7b3
+2026-12-04T13:47:34Z,Reset user password,GroupManagement,success,jlefevre@calderfinch.example,192.0.2.10,lward@calderfinch.example,User,,,335a6992-27ea-ffaa-9cc9-ce3d1c539409
+2026-12-04T14:10:49Z,Reset user password,GroupManagement,success,jlefevre@calderfinch.example,192.0.2.10,cfaure@calderfinch.example,User,,,79fd17aa-9aeb-79ee-c396-e53405be8c47
+2026-12-04T14:15:58Z,Reset user password,GroupManagement,success,mroux@calderfinch.example,192.0.2.10,mroux@calderfinch.example,User,,,4b605f20-b5b0-46aa-9583-3350ea19d9af
+2026-12-04T15:26:05Z,Reset user password,UserManagement,success,jlefevre@calderfinch.example,192.0.2.10,lbonnet@calderfinch.example,User,,,229fd1af-d659-e39a-a29e-9fc1074ea381
+2026-12-04T15:28:46Z,Add member to group,GroupManagement,success,mroux@calderfinch.example,192.0.2.10,apatel@calderfinch.example,User,,,c632e430-304e-8f26-84b8-e5a8d52f9c86

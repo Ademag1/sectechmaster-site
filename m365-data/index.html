@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Microsoft 365 and Entra ID Investigation practice data | SecTechMaster</title>
+<meta name="robots" content="noindex">
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 30%,#12233f,#081022 60%,#040810);color:#e6eefb;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.card{max-width:540px;margin:24px;padding:32px;border:1px solid #3b82f655;border-radius:14px;background:#0c1630cc}
+.brand{font-weight:700}.brand b{color:#3b82f6}
+h1{font-size:26px;margin:18px 0 6px}p{color:#c4d2ea;line-height:1.55}
+a.btn{display:inline-block;margin:10px 0 4px;padding:13px 20px;border-radius:9px;background:#3b82f6;color:#ffffff;font-weight:700;text-decoration:none}
+a.alt{background:transparent;color:#3b82f6;border:1px solid #3b82f6}
+ul{color:#c4d2ea;line-height:1.7;padding-left:20px}small{color:#8696b5}
+</style></head><body><div class="card">
+<div class="brand">Sec<b>TechMaster</b></div>
+<h1>Microsoft 365 &amp; Entra ID Investigation Field Guide</h1>
+<p>Practice data for every lab in the book: one week of Entra ID sign-in and audit logs and Microsoft 365 activity, with a user list.</p>
+<a class="btn" href="SecTechMaster_M365_Practice_Data.zip" download>Download everything (.zip)</a><br>
+<a class="btn alt" href="sectechmaster_m365_data.tgz" download>Splunk app only (.tgz)</a><br>
+<a class="btn alt" href="setup_m365.kql" download>KQL setup script only</a>
+<ul><li>Splunk: index soc_m365, sourcetypes m365:signin, m365:signin_ni, m365:audit, m365:office, lookup cf_users</li><li>KQL (Azure Data Explorer): tables SigninLogs, AADNonInteractiveUserSignInLogs, AuditLogs, OfficeActivity, Users</li><li>Calder &amp; Finch Consulting, 30 November to 4 December 2026, all times UTC</li></ul>
+<small>Fictional practice data for readers of the book. All companies, people, domains and addresses are invented; domains use .example and IPs come from documentation and test ranges.</small>
+</div></body></html>

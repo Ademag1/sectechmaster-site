@@ -1,0 +1,41 @@
+// SecTechMaster - Microsoft 365 and Entra ID Investigation Field Guide - KQL practice data setup
+// Run each command on its own (click inside it and press Shift+Enter), in order.
+
+.create-merge table SigninLogs (TimeGenerated:datetime, UserPrincipalName:string, UserDisplayName:string, AppDisplayName:string, ResourceDisplayName:string, ClientAppUsed:string, IPAddress:string, Location:string, City:string, AutonomousSystemNumber:string, ResultType:string, ResultDescription:string, ConditionalAccessStatus:string, AuthenticationRequirement:string, AuthenticationMethod:string, AuthenticationDetail:string, IsInteractive:bool, IncomingTokenType:string, SessionId:string, UniqueTokenIdentifier:string, UserAgent:string, DeviceOS:string, Browser:string, DeviceTrustType:string, DeviceName:string, RiskLevelDuringSignIn:string, RiskEventTypes_V2:string, CorrelationId:string)
+
+.set-or-replace SigninLogs <|
+    externaldata(TimeGenerated:datetime, UserPrincipalName:string, UserDisplayName:string, AppDisplayName:string, ResourceDisplayName:string, ClientAppUsed:string, IPAddress:string, Location:string, City:string, AutonomousSystemNumber:string, ResultType:string, ResultDescription:string, ConditionalAccessStatus:string, AuthenticationRequirement:string, AuthenticationMethod:string, AuthenticationDetail:string, IsInteractive:bool, IncomingTokenType:string, SessionId:string, UniqueTokenIdentifier:string, UserAgent:string, DeviceOS:string, Browser:string, DeviceTrustType:string, DeviceName:string, RiskLevelDuringSignIn:string, RiskEventTypes_V2:string, CorrelationId:string)
+    [h@"https://sectechmaster.com/m365-data/SigninLogs.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table AADNonInteractiveUserSignInLogs (TimeGenerated:datetime, UserPrincipalName:string, UserDisplayName:string, AppDisplayName:string, ResourceDisplayName:string, ClientAppUsed:string, IPAddress:string, Location:string, City:string, AutonomousSystemNumber:string, ResultType:string, ResultDescription:string, ConditionalAccessStatus:string, AuthenticationRequirement:string, AuthenticationMethod:string, AuthenticationDetail:string, IsInteractive:bool, IncomingTokenType:string, SessionId:string, UniqueTokenIdentifier:string, UserAgent:string, DeviceOS:string, Browser:string, DeviceTrustType:string, DeviceName:string, RiskLevelDuringSignIn:string, RiskEventTypes_V2:string, CorrelationId:string)
+
+.set-or-replace AADNonInteractiveUserSignInLogs <|
+    externaldata(TimeGenerated:datetime, UserPrincipalName:string, UserDisplayName:string, AppDisplayName:string, ResourceDisplayName:string, ClientAppUsed:string, IPAddress:string, Location:string, City:string, AutonomousSystemNumber:string, ResultType:string, ResultDescription:string, ConditionalAccessStatus:string, AuthenticationRequirement:string, AuthenticationMethod:string, AuthenticationDetail:string, IsInteractive:bool, IncomingTokenType:string, SessionId:string, UniqueTokenIdentifier:string, UserAgent:string, DeviceOS:string, Browser:string, DeviceTrustType:string, DeviceName:string, RiskLevelDuringSignIn:string, RiskEventTypes_V2:string, CorrelationId:string)
+    [h@"https://sectechmaster.com/m365-data/AADNonInteractiveUserSignInLogs.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table AuditLogs (TimeGenerated:datetime, OperationName:string, Category:string, Result:string, InitiatedByUser:string, InitiatedByIP:string, TargetName:string, TargetType:string, ModifiedProperties:string, AdditionalDetails:string, CorrelationId:string)
+
+.set-or-replace AuditLogs <|
+    externaldata(TimeGenerated:datetime, OperationName:string, Category:string, Result:string, InitiatedByUser:string, InitiatedByIP:string, TargetName:string, TargetType:string, ModifiedProperties:string, AdditionalDetails:string, CorrelationId:string)
+    [h@"https://sectechmaster.com/m365-data/AuditLogs.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table OfficeActivity (TimeGenerated:datetime, Operation:string, OfficeWorkload:string, RecordType:string, UserId:string, ClientIP:string, UserAgent:string, ResultStatus:string, Parameters:string, Item:string, SourceFileName:string, Site_Url:string, SourceRelativeUrl:string, ExternalAccess:string, AppId:string)
+
+.set-or-replace OfficeActivity <|
+    externaldata(TimeGenerated:datetime, Operation:string, OfficeWorkload:string, RecordType:string, UserId:string, ClientIP:string, UserAgent:string, ResultStatus:string, Parameters:string, Item:string, SourceFileName:string, Site_Url:string, SourceRelativeUrl:string, ExternalAccess:string, AppId:string)
+    [h@"https://sectechmaster.com/m365-data/OfficeActivity.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table Users (UserPrincipalName:string, DisplayName:string, Department:string, Office:string, Role:string, Device:string)
+
+.set-or-replace Users <|
+    externaldata(UserPrincipalName:string, DisplayName:string, Department:string, Office:string, Role:string, Device:string)
+    [h@"https://sectechmaster.com/m365-data/Users.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+// Check: SigninLogs 1,046 / AADNonInteractiveUserSignInLogs 9,690 / AuditLogs 73 / OfficeActivity 9,272 / Users 60
+union withsource=Table SigninLogs, AADNonInteractiveUserSignInLogs, AuditLogs, OfficeActivity, Users
+| summarize count() by Table
