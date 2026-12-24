@@ -1,0 +1,31 @@
+// SecTechMaster - Cloud Investigation with AWS CloudTrail - KQL practice data setup
+// Run each command on its own (click inside it and press Shift+Enter), in order.
+
+.create-merge table AWSCloudTrail (TimeGenerated:datetime, EventName:string, EventSource:string, AWSRegion:string, SourceIpAddress:string, UserAgent:string, UserIdentityType:string, UserIdentityArn:string, UserIdentityUserName:string, UserIdentityAccessKeyId:string, UserIdentityInvokedBy:string, SessionIssuerUserName:string, SessionMfaAuthenticated:string, ErrorCode:string, ErrorMessage:string, RequestParameters:string, ResponseElements:string, AdditionalEventData:string, EventTypeName:string, ManagementEvent:string, ReadOnly:string, RecipientAccountId:string, VpcEndpointId:string, AwsEventId:string)
+
+.set-or-replace AWSCloudTrail <|
+    externaldata(TimeGenerated:datetime, EventName:string, EventSource:string, AWSRegion:string, SourceIpAddress:string, UserAgent:string, UserIdentityType:string, UserIdentityArn:string, UserIdentityUserName:string, UserIdentityAccessKeyId:string, UserIdentityInvokedBy:string, SessionIssuerUserName:string, SessionMfaAuthenticated:string, ErrorCode:string, ErrorMessage:string, RequestParameters:string, ResponseElements:string, AdditionalEventData:string, EventTypeName:string, ManagementEvent:string, ReadOnly:string, RecipientAccountId:string, VpcEndpointId:string, AwsEventId:string)
+    [h@"https://sectechmaster.com/aws-data/AWSCloudTrail.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table AWSVPCFlow (TimeGenerated:datetime, AccountId:string, Region:string, VpcId:string, InterfaceId:string, InstanceId:string, SrcAddr:string, DstAddr:string, SrcPort:long, DstPort:long, Protocol:long, Packets:long, Bytes:long, Action:string, FlowDirection:string)
+
+.set-or-replace AWSVPCFlow <|
+    externaldata(TimeGenerated:datetime, AccountId:string, Region:string, VpcId:string, InterfaceId:string, InstanceId:string, SrcAddr:string, DstAddr:string, SrcPort:long, DstPort:long, Protocol:long, Packets:long, Bytes:long, Action:string, FlowDirection:string)
+    [h@"https://sectechmaster.com/aws-data/AWSVPCFlow.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table AWSGuardDuty (TimeGenerated:datetime, TimeCreated:datetime, AccountId:string, Region:string, Id:string, ActivityType:string, Severity:long, Title:string, Description:string, ResourceDetails:string)
+
+.set-or-replace AWSGuardDuty <|
+    externaldata(TimeGenerated:datetime, TimeCreated:datetime, AccountId:string, Region:string, Id:string, ActivityType:string, Severity:long, Title:string, Description:string, ResourceDetails:string)
+    [h@"https://sectechmaster.com/aws-data/AWSGuardDuty.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table Identities (Name:string, Type:string, Arn:string, Owner:string, Purpose:string, ConsoleAccess:string, MfaEnabled:string, Policies:string, Created:string)
+
+.set-or-replace Identities <|
+    externaldata(Name:string, Type:string, Arn:string, Owner:string, Purpose:string, ConsoleAccess:string, MfaEnabled:string, Policies:string, Created:string)
+    [h@"https://sectechmaster.com/aws-data/Identities.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
