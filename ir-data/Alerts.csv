@@ -1,0 +1,150 @@
+TimeGenerated,AlertId,AlertName,Severity,Source,Entity,Status,Owner,Comment
+2026-12-07T09:06:03Z,HP-1014,USB mass storage connected,Low,EDR,WS-043,Closed - Benign,aholt,IT admin script
+2026-12-07T09:27:43Z,HP-1011,Multiple failed sign-ins,Low,Entra ID,gturner,Closed - Benign,spark,Known VPN
+2026-12-07T09:31:10Z,HP-1137,User-reported phishing,Medium,Report button,asaunders,Closed - Resolved,aholt,Phish confirmed; purged 23 copies at 11:02; sender and URL blocked. No clicks checked.
+2026-12-07T11:08:13Z,HP-1004,Port scan detected,Low,Firewall,WS-042,Closed - Benign,aholt,IT admin script
+2026-12-07T11:47:00Z,HP-1003,Email with malicious URL delivered,Low,Mail filter,dgreen,Closed - Benign,aholt,Cleaned by AV
+2026-12-07T12:53:58Z,HP-1016,Sign-in from unfamiliar location,Medium,Entra ID,cmoore,Closed - Resolved,aholt,Known VPN
+2026-12-07T13:27:22Z,HP-1009,Multiple failed sign-ins,Low,Entra ID,umarsh,Closed - Resolved,spark,Scanner is authorised
+2026-12-07T13:38:32Z,HP-1001,USB mass storage connected,Low,EDR,WS-045,Closed - Benign,spark,IT admin script
+2026-12-07T13:50:43Z,HP-1017,Port scan detected,Low,Firewall,WS-035,Closed - Benign,spark,Quarantined
+2026-12-07T14:06:00Z,HP-1138,Sign-in from unfamiliar location,Medium,Entra ID,tokafor,Closed - Benign,tlamb,Probably VPN
+2026-12-07T14:21:00Z,HP-1139,Suspicious inbox rule,High,Defender for Office,tokafor,New,,
+2026-12-07T15:05:55Z,HP-1010,Potentially unwanted application,Low,Defender AV,WS-013,Closed - Resolved,aholt,Quarantined
+2026-12-07T15:51:11Z,HP-1015,Potentially unwanted application,Low,Defender AV,WS-005,Closed - False positive,tlamb,Known VPN
+2026-12-07T16:34:40Z,HP-1008,Potentially unwanted application,Low,Defender AV,WS-049,Closed - False positive,spark,Quarantined
+2026-12-07T16:55:03Z,HP-1018,USB mass storage connected,Low,EDR,WS-007,Closed - Benign,spark,IT admin script
+2026-12-07T17:01:05Z,HP-1012,Multiple failed sign-ins,Low,Entra ID,vgrant,Closed - Benign,spark,Known VPN
+2026-12-07T17:14:02Z,HP-1007,Email with malicious URL delivered,Low,Mail filter,pburke,Closed - Benign,spark,Quarantined
+2026-12-07T18:23:43Z,HP-1005,Malware detected and removed,Low,Defender AV,WS-048,Closed - False positive,tlamb,Scanner is authorised
+2026-12-07T18:32:56Z,HP-1006,USB mass storage connected,Low,EDR,WS-026,Closed - Resolved,spark,IT admin script
+2026-12-07T18:48:14Z,HP-1002,Admin account sign-in outside hours,Medium,Entra ID,xives,Closed - Benign,spark,Cleaned by AV
+2026-12-07T19:12:51Z,HP-1019,USB mass storage connected,Low,EDR,WS-043,Closed - False positive,aholt,Known VPN
+2026-12-07T19:16:21Z,HP-1013,USB mass storage connected,Low,EDR,WS-019,Closed - Resolved,spark,Known VPN
+2026-12-08T07:13:19Z,HP-1045,Sign-in from unfamiliar location,Medium,Entra ID,xives,Closed - Resolved,tlamb,Quarantined
+2026-12-08T07:29:47Z,HP-1022,Email with malicious URL delivered,Low,Mail filter,tlamb,Closed - Benign,aholt,Cleaned by AV
+2026-12-08T07:43:00Z,HP-1140,MFA request denied by user,Low,Entra ID,mbell,Closed - Benign,spark,"User denied, no action"
+2026-12-08T08:10:45Z,HP-1044,Email with malicious URL delivered,Low,Mail filter,bhughes,Closed - Resolved,aholt,Quarantined
+2026-12-08T08:24:52Z,HP-1053,Admin account sign-in outside hours,Medium,Entra ID,zowen,Closed - Benign,aholt,"User travelling, confirmed"
+2026-12-08T09:30:17Z,HP-1051,Malware detected and removed,Low,Defender AV,WS-046,Closed - Benign,spark,Scanner is authorised
+2026-12-08T10:23:55Z,HP-1040,USB mass storage connected,Low,EDR,WS-023,Closed - Benign,spark,Quarantined
+2026-12-08T10:37:43Z,HP-1050,Malware detected and removed,Low,Defender AV,WS-012,Closed - Benign,aholt,Scanner is authorised
+2026-12-08T10:58:08Z,HP-1032,Email with malicious URL delivered,Low,Mail filter,wnolan,Closed - False positive,aholt,"User travelling, confirmed"
+2026-12-08T11:12:48Z,HP-1023,Admin account sign-in outside hours,Medium,Entra ID,kyoung,Closed - Benign,tlamb,Scanner is authorised
+2026-12-08T12:15:08Z,HP-1038,Port scan detected,Low,Firewall,WS-004,Closed - False positive,aholt,Cleaned by AV
+2026-12-08T12:21:34Z,HP-1033,Port scan detected,Low,Firewall,WS-031,Closed - Benign,aholt,Quarantined
+2026-12-08T14:03:23Z,HP-1024,Sign-in from unfamiliar location,Medium,Entra ID,oross,Closed - False positive,tlamb,"User travelling, confirmed"
+2026-12-08T14:12:19Z,HP-1042,USB mass storage connected,Low,EDR,WS-043,Closed - False positive,spark,Known VPN
+2026-12-08T14:17:05Z,HP-1036,Multiple failed sign-ins,Low,Entra ID,dgreen,Closed - Resolved,spark,IT admin script
+2026-12-08T14:31:06Z,HP-1039,Admin account sign-in outside hours,Medium,Entra ID,jdoyle,Closed - Resolved,tlamb,Known VPN
+2026-12-08T14:32:15Z,HP-1048,Malware detected and removed,Low,Defender AV,WS-007,Closed - Resolved,aholt,IT admin script
+2026-12-08T14:44:06Z,HP-1043,Admin account sign-in outside hours,Medium,Entra ID,jdoyle,Closed - Benign,tlamb,Known VPN
+2026-12-08T15:01:53Z,HP-1049,USB mass storage connected,Low,EDR,WS-049,Closed - False positive,spark,Scanner is authorised
+2026-12-08T15:13:08Z,HP-1041,Port scan detected,Low,Firewall,LT-044,Closed - Benign,tlamb,Quarantined
+2026-12-08T15:33:52Z,HP-1026,Malware detected and removed,Low,Defender AV,LT-044,Closed - Resolved,aholt,Scanner is authorised
+2026-12-08T15:58:16Z,HP-1030,Suspicious PowerShell command line,Medium,EDR,WS-033,Closed - Resolved,spark,Cleaned by AV
+2026-12-08T16:08:57Z,HP-1035,Multiple failed sign-ins,Low,Entra ID,iwebb,Closed - False positive,aholt,Quarantined
+2026-12-08T16:49:24Z,HP-1025,USB mass storage connected,Low,EDR,WS-007,Closed - Benign,tlamb,Quarantined
+2026-12-08T16:52:58Z,HP-1021,Port scan detected,Low,Firewall,WS-008,Closed - Resolved,tlamb,IT admin script
+2026-12-08T17:13:00Z,HP-1046,Admin account sign-in outside hours,Medium,Entra ID,xives,Closed - False positive,spark,Known VPN
+2026-12-08T17:32:37Z,HP-1028,USB mass storage connected,Low,EDR,WS-049,Closed - Resolved,tlamb,"User travelling, confirmed"
+2026-12-08T17:35:28Z,HP-1029,Multiple failed sign-ins,Low,Entra ID,rnash,Closed - Resolved,aholt,Cleaned by AV
+2026-12-08T17:36:13Z,HP-1034,Suspicious PowerShell command line,Medium,EDR,WS-005,Closed - False positive,spark,Scanner is authorised
+2026-12-08T17:51:46Z,HP-1020,Email with malicious URL delivered,Low,Mail filter,wnolan,Closed - Benign,tlamb,IT admin script
+2026-12-08T18:03:36Z,HP-1031,Sign-in from unfamiliar location,Medium,Entra ID,mali,Closed - Resolved,spark,Quarantined
+2026-12-08T18:07:04Z,HP-1037,Suspicious PowerShell command line,Medium,EDR,WS-036,Closed - Benign,aholt,IT admin script
+2026-12-08T18:15:53Z,HP-1047,Port scan detected,Low,Firewall,WS-043,Closed - Resolved,tlamb,Cleaned by AV
+2026-12-08T18:42:19Z,HP-1052,Port scan detected,Low,Firewall,WS-012,Closed - Resolved,spark,Scanner is authorised
+2026-12-08T19:01:35Z,HP-1027,Malware detected and removed,Low,Defender AV,WS-004,Closed - Resolved,tlamb,"User travelling, confirmed"
+2026-12-09T08:50:44Z,HP-1060,Malware detected and removed,Low,Defender AV,LT-044,Closed - Benign,aholt,Scanner is authorised
+2026-12-09T08:55:50Z,HP-1061,Admin account sign-in outside hours,Medium,Entra ID,rcole,Closed - Resolved,tlamb,Known VPN
+2026-12-09T09:32:44Z,HP-1067,Sign-in from unfamiliar location,Medium,Entra ID,gholt,Closed - Benign,aholt,IT admin script
+2026-12-09T09:37:47Z,HP-1072,Multiple failed sign-ins,Low,Entra ID,gholt,Closed - Benign,aholt,"User travelling, confirmed"
+2026-12-09T10:15:16Z,HP-1065,Malware detected and removed,Low,Defender AV,WS-041,Closed - False positive,spark,IT admin script
+2026-12-09T10:21:30Z,HP-1142,Suspicious script execution,Medium,EDR,WS-026,Closed - False positive,tlamb,User says he opened a shipping label. AV scan clean.
+2026-12-09T12:41:57Z,HP-1062,Suspicious PowerShell command line,Medium,EDR,WS-029,Closed - Benign,aholt,Known VPN
+2026-12-09T13:18:01Z,HP-1064,Suspicious PowerShell command line,Medium,EDR,WS-039,Closed - Benign,tlamb,Scanner is authorised
+2026-12-09T13:20:18Z,HP-1058,Multiple failed sign-ins,Low,Entra ID,fwalsh,Closed - Resolved,tlamb,Known VPN
+2026-12-09T13:34:03Z,HP-1066,Malware detected and removed,Low,Defender AV,WS-015,Closed - Resolved,spark,"User travelling, confirmed"
+2026-12-09T13:45:22Z,HP-1056,Suspicious PowerShell command line,Medium,EDR,WS-050,Closed - False positive,spark,IT admin script
+2026-12-09T14:10:05Z,HP-1059,Multiple failed sign-ins,Low,Entra ID,zkerr,Closed - False positive,spark,Scanner is authorised
+2026-12-09T15:15:37Z,HP-1054,Suspicious PowerShell command line,Medium,EDR,WS-003,Closed - Benign,aholt,Known VPN
+2026-12-09T15:20:15Z,HP-1063,Sign-in from unfamiliar location,Medium,Entra ID,rnash,Closed - Benign,aholt,Quarantined
+2026-12-09T15:26:21Z,HP-1073,Multiple failed sign-ins,Low,Entra ID,sdunn,Closed - Benign,aholt,Known VPN
+2026-12-09T15:29:55Z,HP-1068,Admin account sign-in outside hours,Medium,Entra ID,oirwin,Closed - Resolved,spark,Quarantined
+2026-12-09T15:51:12Z,HP-1069,Port scan detected,Low,Firewall,WS-021,Closed - Benign,aholt,IT admin script
+2026-12-09T18:13:37Z,HP-1071,Port scan detected,Low,Firewall,WS-024,Closed - Benign,tlamb,"User travelling, confirmed"
+2026-12-09T19:00:12Z,HP-1070,Admin account sign-in outside hours,Medium,Entra ID,bhughes,Closed - Benign,aholt,Quarantined
+2026-12-09T19:02:18Z,HP-1055,Email with malicious URL delivered,Low,Mail filter,kpatel,Closed - False positive,tlamb,"User travelling, confirmed"
+2026-12-09T19:22:55Z,HP-1057,Malware detected and removed,Low,Defender AV,WS-008,Closed - Benign,aholt,Known VPN
+2026-12-10T08:03:09Z,HP-1076,Suspicious PowerShell command line,Medium,EDR,WS-042,Closed - Resolved,spark,IT admin script
+2026-12-10T08:28:00Z,HP-1091,Multiple failed sign-ins,Low,Entra ID,tellis,Closed - Benign,spark,Cleaned by AV
+2026-12-10T08:45:19Z,HP-1087,Suspicious PowerShell command line,Medium,EDR,WS-007,Closed - Resolved,spark,IT admin script
+2026-12-10T09:02:18Z,HP-1090,Admin account sign-in outside hours,Medium,Entra ID,mbell,Closed - Benign,tlamb,Scanner is authorised
+2026-12-10T09:19:52Z,HP-1088,Suspicious PowerShell command line,Medium,EDR,WS-018,Closed - Benign,spark,"User travelling, confirmed"
+2026-12-10T09:47:45Z,HP-1083,Email with malicious URL delivered,Low,Mail filter,xives,Closed - Resolved,tlamb,"User travelling, confirmed"
+2026-12-10T09:53:10Z,HP-1079,Sign-in from unfamiliar location,Medium,Entra ID,fwalsh,Closed - False positive,tlamb,Quarantined
+2026-12-10T11:05:00Z,HP-1141,Customer report: suspicious bank change email,High,Phone (finance),tokafor,Closed - Resolved,aholt,"Castell Retail called finance; payment of EUR 48,200 sent 9 Dec to new account. Bank recall requested."
+2026-12-10T12:46:46Z,HP-1082,Malware detected and removed,Low,Defender AV,WS-036,Closed - Benign,aholt,Cleaned by AV
+2026-12-10T13:03:30Z,HP-1078,Email with malicious URL delivered,Low,Mail filter,pburke,Closed - Resolved,aholt,Quarantined
+2026-12-10T14:30:33Z,HP-1084,Potentially unwanted application,Low,Defender AV,LT-044,Closed - Benign,spark,Cleaned by AV
+2026-12-10T15:06:58Z,HP-1086,Multiple failed sign-ins,Low,Entra ID,wnolan,Closed - Benign,aholt,"User travelling, confirmed"
+2026-12-10T15:32:07Z,HP-1085,Sign-in from unfamiliar location,Medium,Entra ID,xives,Closed - Benign,aholt,"User travelling, confirmed"
+2026-12-10T15:40:00Z,HP-1147,Possible SQL injection,Low,WAF (detection mode),APP01,Closed - Benign,spark,"WAF detected it, attempts blocked"
+2026-12-10T16:01:28Z,HP-1077,Sign-in from unfamiliar location,Medium,Entra ID,mali,Closed - False positive,aholt,"User travelling, confirmed"
+2026-12-10T16:45:04Z,HP-1074,Multiple failed sign-ins,Low,Entra ID,kyoung,Closed - Resolved,aholt,Known VPN
+2026-12-10T16:55:00Z,HP-1148,Large upload to personal cloud storage,Medium,Web proxy,jharlow,New,,
+2026-12-10T17:24:59Z,HP-1089,Suspicious PowerShell command line,Medium,EDR,WS-031,Closed - Benign,spark,"User travelling, confirmed"
+2026-12-10T18:06:14Z,HP-1081,Sign-in from unfamiliar location,Medium,Entra ID,hbyrne,Closed - Resolved,tlamb,"User travelling, confirmed"
+2026-12-10T18:32:50Z,HP-1075,Admin account sign-in outside hours,Medium,Entra ID,pchan,Closed - False positive,aholt,Known VPN
+2026-12-10T18:59:44Z,HP-1080,Suspicious PowerShell command line,Medium,EDR,WS-004,Closed - Resolved,spark,Cleaned by AV
+2026-12-11T07:12:59Z,HP-1117,Potentially unwanted application,Low,Defender AV,WS-015,Closed - Resolved,aholt,Scanner is authorised
+2026-12-11T07:16:42Z,HP-1118,Suspicious PowerShell command line,Medium,EDR,WS-007,Closed - Resolved,aholt,Cleaned by AV
+2026-12-11T07:22:58Z,HP-1114,Multiple failed sign-ins,Low,Entra ID,gholt,Closed - False positive,tlamb,IT admin script
+2026-12-11T07:29:43Z,HP-1098,Multiple failed sign-ins,Low,Entra ID,jdoyle,Closed - Resolved,spark,IT admin script
+2026-12-11T07:32:23Z,HP-1095,Potentially unwanted application,Low,Defender AV,WS-014,Closed - False positive,aholt,Quarantined
+2026-12-11T08:14:00Z,HP-1149,Device reported lost,Medium,Service desk,LT-044,Closed - Resolved,aholt,Laptop left on train 10 Dec evening. Locked and wipe sent.
+2026-12-11T08:19:19Z,HP-1109,Multiple failed sign-ins,Low,Entra ID,ufox,Closed - Resolved,tlamb,Quarantined
+2026-12-11T09:27:11Z,HP-1096,Potentially unwanted application,Low,Defender AV,WS-015,Closed - Benign,spark,IT admin script
+2026-12-11T09:53:05Z,HP-1122,Suspicious PowerShell command line,Medium,EDR,WS-021,Closed - False positive,aholt,IT admin script
+2026-12-11T09:56:57Z,HP-1103,Multiple failed sign-ins,Low,Entra ID,umarsh,Closed - Benign,spark,IT admin script
+2026-12-11T10:12:29Z,HP-1111,Port scan detected,Low,Firewall,WS-016,Closed - False positive,tlamb,Quarantined
+2026-12-11T10:31:26Z,HP-1110,Admin account sign-in outside hours,Medium,Entra ID,rnash,Closed - Benign,aholt,Quarantined
+2026-12-11T10:53:16Z,HP-1100,USB mass storage connected,Low,EDR,WS-045,Closed - Resolved,spark,"User travelling, confirmed"
+2026-12-11T10:56:39Z,HP-1115,USB mass storage connected,Low,EDR,WS-003,Closed - Benign,tlamb,IT admin script
+2026-12-11T11:00:25Z,HP-1105,Admin account sign-in outside hours,Medium,Entra ID,wnolan,Closed - Benign,tlamb,Cleaned by AV
+2026-12-11T11:09:48Z,HP-1113,Malware detected and removed,Low,Defender AV,WS-013,Closed - Benign,tlamb,Quarantined
+2026-12-11T11:12:48Z,HP-1097,Potentially unwanted application,Low,Defender AV,WS-008,Closed - Benign,spark,Scanner is authorised
+2026-12-11T11:12:55Z,HP-1119,Email with malicious URL delivered,Low,Mail filter,kyoung,Closed - Resolved,spark,Scanner is authorised
+2026-12-11T12:26:54Z,HP-1107,Admin account sign-in outside hours,Medium,Entra ID,bhughes,Closed - Resolved,spark,"User travelling, confirmed"
+2026-12-11T12:47:00Z,HP-1123,Port scan detected,Low,Firewall,WS-008,Closed - Benign,aholt,Scanner is authorised
+2026-12-11T13:00:08Z,HP-1099,Potentially unwanted application,Low,Defender AV,WS-010,Closed - Benign,aholt,IT admin script
+2026-12-11T13:32:20Z,HP-1093,Multiple failed sign-ins,Low,Entra ID,xives,Closed - Resolved,spark,Scanner is authorised
+2026-12-11T13:51:24Z,HP-1104,Sign-in from unfamiliar location,Medium,Entra ID,jdoyle,Closed - Benign,tlamb,Known VPN
+2026-12-11T14:20:32Z,HP-1121,Sign-in from unfamiliar location,Medium,Entra ID,estone,Closed - Benign,aholt,Scanner is authorised
+2026-12-11T14:30:48Z,HP-1116,Email with malicious URL delivered,Low,Mail filter,kevans,Closed - Benign,tlamb,"User travelling, confirmed"
+2026-12-11T15:13:44Z,HP-1112,Malware detected and removed,Low,Defender AV,WS-008,Closed - False positive,aholt,Cleaned by AV
+2026-12-11T15:51:56Z,HP-1094,USB mass storage connected,Low,EDR,WS-028,Closed - Benign,tlamb,Cleaned by AV
+2026-12-11T16:00:00Z,HP-1106,Sign-in from unfamiliar location,Medium,Entra ID,dreid,Closed - Resolved,spark,Cleaned by AV
+2026-12-11T17:26:05Z,HP-1101,Admin account sign-in outside hours,Medium,Entra ID,rnash,Closed - Benign,spark,Quarantined
+2026-12-11T18:00:05Z,HP-1102,Port scan detected,Low,Firewall,WS-007,Closed - Resolved,spark,Known VPN
+2026-12-11T18:18:30Z,HP-1108,Suspicious PowerShell command line,Medium,EDR,WS-021,Closed - Benign,spark,Quarantined
+2026-12-11T18:25:37Z,HP-1124,Admin account sign-in outside hours,Medium,Entra ID,oirwin,Closed - False positive,aholt,Known VPN
+2026-12-11T18:28:25Z,HP-1092,Suspicious PowerShell command line,Medium,EDR,WS-034,Closed - Benign,aholt,IT admin script
+2026-12-11T18:59:51Z,HP-1120,Email with malicious URL delivered,Low,Mail filter,kpatel,Closed - Benign,aholt,Cleaned by AV
+2026-12-11T23:42:00Z,HP-1143,Credential dumping (LSASS memory),High,EDR,WS-026,New,,
+2026-12-12T02:14:00Z,HP-1144,Unusual outbound data volume,High,Firewall,FS01,New,,
+2026-12-12T03:05:00Z,HP-1145,Shadow copies deleted,High,EDR,FS01,Closed - Resolved,oncall-jdoyle,"Paged 03:09. FS01 isolated 03:41, WS-027 isolated 03:44."
+2026-12-12T03:09:00Z,HP-1146,Mass file rename (possible ransomware),High,EDR,FS01,Closed - Resolved,oncall-jdoyle,See HP shadow copy alert
+2026-12-12T07:19:50Z,HP-1129,Suspicious PowerShell command line,Medium,EDR,WS-044,Closed - False positive,spark,Scanner is authorised
+2026-12-12T10:26:28Z,HP-1125,Multiple failed sign-ins,Low,Entra ID,jdoyle,Closed - Benign,spark,Known VPN
+2026-12-12T11:29:08Z,HP-1127,Port scan detected,Low,Firewall,WS-028,Closed - Benign,tlamb,Cleaned by AV
+2026-12-12T11:59:42Z,HP-1130,Suspicious PowerShell command line,Medium,EDR,WS-040,Closed - Benign,tlamb,Scanner is authorised
+2026-12-12T17:36:11Z,HP-1128,Sign-in from unfamiliar location,Medium,Entra ID,ufox,Closed - False positive,spark,Known VPN
+2026-12-12T18:03:41Z,HP-1126,Suspicious PowerShell command line,Medium,EDR,WS-003,Closed - False positive,tlamb,Cleaned by AV
+2026-12-13T07:02:10Z,HP-1131,Port scan detected,Low,Firewall,WS-049,Closed - Benign,spark,Scanner is authorised
+2026-12-13T08:24:53Z,HP-1134,USB mass storage connected,Low,EDR,WS-007,Closed - False positive,aholt,Cleaned by AV
+2026-12-13T10:14:09Z,HP-1133,Sign-in from unfamiliar location,Medium,Entra ID,nhill,Closed - Benign,aholt,Scanner is authorised
+2026-12-13T15:06:54Z,HP-1136,Suspicious PowerShell command line,Medium,EDR,WS-040,Closed - False positive,tlamb,Quarantined
+2026-12-13T17:03:59Z,HP-1135,Sign-in from unfamiliar location,Medium,Entra ID,zowen,Closed - Resolved,tlamb,IT admin script
+2026-12-13T18:37:37Z,HP-1132,Suspicious PowerShell command line,Medium,EDR,WS-016,Closed - Benign,spark,Scanner is authorised

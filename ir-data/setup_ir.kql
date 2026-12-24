@@ -1,0 +1,87 @@
+// SecTechMaster - Incident Response Playbooks - KQL practice data setup
+// Run each command on its own (click inside it and press Shift+Enter), in order.
+
+.create-merge table Alerts (TimeGenerated:datetime, AlertId:string, AlertName:string, Severity:string, Source:string, Entity:string, Status:string, Owner:string, Comment:string)
+
+.set-or-replace Alerts <|
+    externaldata(TimeGenerated:datetime, AlertId:string, AlertName:string, Severity:string, Source:string, Entity:string, Status:string, Owner:string, Comment:string)
+    [h@"https://sectechmaster.com/ir-data/Alerts.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table EmailEvents (TimeGenerated:datetime, MessageId:string, Direction:string, SenderAddress:string, RecipientAddress:string, Subject:string, Url:string, Attachment:string, DeliveryAction:string, SenderIp:string)
+
+.set-or-replace EmailEvents <|
+    externaldata(TimeGenerated:datetime, MessageId:string, Direction:string, SenderAddress:string, RecipientAddress:string, Subject:string, Url:string, Attachment:string, DeliveryAction:string, SenderIp:string)
+    [h@"https://sectechmaster.com/ir-data/EmailEvents.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table UrlClickEvents (TimeGenerated:datetime, UserPrincipalName:string, Url:string, ActionType:string, Device:string)
+
+.set-or-replace UrlClickEvents <|
+    externaldata(TimeGenerated:datetime, UserPrincipalName:string, Url:string, ActionType:string, Device:string)
+    [h@"https://sectechmaster.com/ir-data/UrlClickEvents.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table SigninEvents (TimeGenerated:datetime, UserPrincipalName:string, IPAddress:string, Country:string, AppName:string, ResultType:string, MfaResult:string, AuthMethod:string, UserAgent:string)
+
+.set-or-replace SigninEvents <|
+    externaldata(TimeGenerated:datetime, UserPrincipalName:string, IPAddress:string, Country:string, AppName:string, ResultType:string, MfaResult:string, AuthMethod:string, UserAgent:string)
+    [h@"https://sectechmaster.com/ir-data/SigninEvents.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table MailboxEvents (TimeGenerated:datetime, UserPrincipalName:string, Operation:string, Details:string, ClientIP:string)
+
+.set-or-replace MailboxEvents <|
+    externaldata(TimeGenerated:datetime, UserPrincipalName:string, Operation:string, Details:string, ClientIP:string)
+    [h@"https://sectechmaster.com/ir-data/MailboxEvents.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table ProcessEvents (TimeGenerated:datetime, Host:string, User:string, ProcessId:long, Image:string, CommandLine:string, ParentImage:string, SHA256:string, Signer:string)
+
+.set-or-replace ProcessEvents <|
+    externaldata(TimeGenerated:datetime, Host:string, User:string, ProcessId:long, Image:string, CommandLine:string, ParentImage:string, SHA256:string, Signer:string)
+    [h@"https://sectechmaster.com/ir-data/ProcessEvents.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table NetworkEvents (TimeGenerated:datetime, Host:string, User:string, Image:string, SourceIp:string, DestinationIp:string, DestinationPort:long, DestinationHost:string, BytesSent:long, BytesReceived:long)
+
+.set-or-replace NetworkEvents <|
+    externaldata(TimeGenerated:datetime, Host:string, User:string, Image:string, SourceIp:string, DestinationIp:string, DestinationPort:long, DestinationHost:string, BytesSent:long, BytesReceived:long)
+    [h@"https://sectechmaster.com/ir-data/NetworkEvents.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table FileEvents (TimeGenerated:datetime, Host:string, User:string, ActionType:string, FilePath:string, NewFilePath:string, Process:string)
+
+.set-or-replace FileEvents <|
+    externaldata(TimeGenerated:datetime, Host:string, User:string, ActionType:string, FilePath:string, NewFilePath:string, Process:string)
+    [h@"https://sectechmaster.com/ir-data/FileEvents.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table WebLogs (TimeGenerated:datetime, Host:string, ClientIp:string, Method:string, Uri:string, Status:long, BytesSent:long, UserAgent:string, TimeTakenMs:long)
+
+.set-or-replace WebLogs <|
+    externaldata(TimeGenerated:datetime, Host:string, ClientIp:string, Method:string, Uri:string, Status:long, BytesSent:long, UserAgent:string, TimeTakenMs:long)
+    [h@"https://sectechmaster.com/ir-data/WebLogs.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table DeviceEvents (TimeGenerated:datetime, Device:string, UserPrincipalName:string, Action:string, Result:string, IPAddress:string, Details:string)
+
+.set-or-replace DeviceEvents <|
+    externaldata(TimeGenerated:datetime, Device:string, UserPrincipalName:string, Action:string, Result:string, IPAddress:string, Details:string)
+    [h@"https://sectechmaster.com/ir-data/DeviceEvents.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table Users (UserPrincipalName:string, User:string, DisplayName:string, Department:string, Device:string, DeviceIp:string, Title:string, Status:string)
+
+.set-or-replace Users <|
+    externaldata(UserPrincipalName:string, User:string, DisplayName:string, Department:string, Device:string, DeviceIp:string, Title:string, Status:string)
+    [h@"https://sectechmaster.com/ir-data/Users.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
+.create-merge table Hosts (Host:string, Ip:string, Type:string, Owner:string, Role:string)
+
+.set-or-replace Hosts <|
+    externaldata(Host:string, Ip:string, Type:string, Owner:string, Role:string)
+    [h@"https://sectechmaster.com/ir-data/Hosts.csv"]
+    with (format="csv", ignoreFirstRecord=true)
+
